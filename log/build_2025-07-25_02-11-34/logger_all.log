@@ -1,0 +1,485 @@
+[2.540s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[2.541s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffff97de7310>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffff97fd4250>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffff97fd4250>>, mixin_verb=('build',))
+[5.698s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[5.699s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[5.700s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[5.700s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[5.701s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[5.702s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[5.702s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/ubuntu/robot_ws'
+[5.704s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[5.705s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[5.706s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[5.707s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[5.708s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[5.709s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[5.709s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[5.710s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[5.711s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[5.874s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[5.875s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[5.875s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[5.876s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[5.876s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[5.878s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[5.879s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[5.880s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[5.881s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['ignore', 'ignore_ament_install']
+[5.882s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'ignore'
+[5.883s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'ignore_ament_install'
+[5.884s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['colcon_pkg']
+[5.884s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'colcon_pkg'
+[5.885s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['colcon_meta']
+[5.885s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'colcon_meta'
+[5.886s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['ros']
+[5.886s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'ros'
+[5.887s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['cmake', 'python']
+[5.888s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'cmake'
+[5.888s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'python'
+[5.889s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extensions ['python_setup_py']
+[5.890s] Level 1:colcon.colcon_core.package_identification:_identify(config) by extension 'python_setup_py'
+[5.891s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server) by extensions ['ignore', 'ignore_ament_install']
+[5.892s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server) by extension 'ignore'
+[5.893s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server) by extension 'ignore_ament_install'
+[5.894s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server) by extensions ['colcon_pkg']
+[5.894s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server) by extension 'colcon_pkg'
+[5.895s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server) by extensions ['colcon_meta']
+[5.895s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server) by extension 'colcon_meta'
+[5.896s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server) by extensions ['ros']
+[5.897s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server) by extension 'ros'
+[5.898s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server) by extensions ['cmake', 'python']
+[5.898s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server) by extension 'cmake'
+[5.899s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server) by extension 'python'
+[5.899s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server) by extensions ['python_setup_py']
+[5.900s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server) by extension 'python_setup_py'
+[5.901s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/__pycache__) by extensions ['ignore', 'ignore_ament_install']
+[5.902s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/__pycache__) by extension 'ignore'
+[5.903s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/__pycache__) by extension 'ignore_ament_install'
+[5.904s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/__pycache__) by extensions ['colcon_pkg']
+[5.904s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/__pycache__) by extension 'colcon_pkg'
+[5.905s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/__pycache__) by extensions ['colcon_meta']
+[5.905s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/__pycache__) by extension 'colcon_meta'
+[5.906s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/__pycache__) by extensions ['ros']
+[5.906s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/__pycache__) by extension 'ros'
+[5.908s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/__pycache__) by extensions ['cmake', 'python']
+[5.908s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/__pycache__) by extension 'cmake'
+[5.909s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/__pycache__) by extension 'python'
+[5.909s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/__pycache__) by extensions ['python_setup_py']
+[5.910s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/__pycache__) by extension 'python_setup_py'
+[5.911s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/templates) by extensions ['ignore', 'ignore_ament_install']
+[5.912s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/templates) by extension 'ignore'
+[5.913s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/templates) by extension 'ignore_ament_install'
+[5.914s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/templates) by extensions ['colcon_pkg']
+[5.914s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/templates) by extension 'colcon_pkg'
+[5.915s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/templates) by extensions ['colcon_meta']
+[5.916s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/templates) by extension 'colcon_meta'
+[5.916s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/templates) by extensions ['ros']
+[5.917s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/templates) by extension 'ros'
+[5.918s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/templates) by extensions ['cmake', 'python']
+[5.918s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/templates) by extension 'cmake'
+[5.919s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/templates) by extension 'python'
+[5.920s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/templates) by extensions ['python_setup_py']
+[5.920s] Level 1:colcon.colcon_core.package_identification:_identify(flask_server/templates) by extension 'python_setup_py'
+[5.922s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[5.923s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[5.923s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[5.927s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[5.928s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[5.928s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[5.929s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[5.930s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[5.931s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[5.932s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[5.933s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[5.933s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[5.934s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[5.934s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[5.935s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[5.936s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[5.937s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[5.937s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[5.938s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[5.939s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[5.940s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps) by extensions ['ignore', 'ignore_ament_install']
+[5.941s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps) by extension 'ignore'
+[5.942s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps) by extension 'ignore_ament_install'
+[5.943s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps) by extensions ['colcon_pkg']
+[5.943s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps) by extension 'colcon_pkg'
+[5.944s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps) by extensions ['colcon_meta']
+[5.944s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps) by extension 'colcon_meta'
+[5.945s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps) by extensions ['ros']
+[5.945s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps) by extension 'ros'
+[5.979s] DEBUG:colcon.colcon_core.package_identification:Package 'src/gps' with type 'ros.ament_python' and name 'gps'
+[5.981s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_pkg) by extensions ['ignore', 'ignore_ament_install']
+[5.982s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_pkg) by extension 'ignore'
+[5.983s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_pkg) by extension 'ignore_ament_install'
+[5.984s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_pkg) by extensions ['colcon_pkg']
+[5.985s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_pkg) by extension 'colcon_pkg'
+[5.986s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_pkg) by extensions ['colcon_meta']
+[5.986s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_pkg) by extension 'colcon_meta'
+[5.987s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_pkg) by extensions ['ros']
+[5.987s] Level 1:colcon.colcon_core.package_identification:_identify(src/gps_pkg) by extension 'ros'
+[5.995s] DEBUG:colcon.colcon_core.package_identification:Package 'src/gps_pkg' with type 'ros.ament_python' and name 'gps_pkg'
+[5.997s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu) by extensions ['ignore', 'ignore_ament_install']
+[5.998s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu) by extension 'ignore'
+[5.999s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu) by extension 'ignore_ament_install'
+[6.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu) by extensions ['colcon_pkg']
+[6.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu) by extension 'colcon_pkg'
+[6.001s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu) by extensions ['colcon_meta']
+[6.001s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu) by extension 'colcon_meta'
+[6.002s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu) by extensions ['ros']
+[6.003s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu) by extension 'ros'
+[6.012s] DEBUG:colcon.colcon_core.package_identification:Package 'src/imu' with type 'ros.ament_python' and name 'wit_ros2_imu'
+[6.013s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_pkg) by extensions ['ignore', 'ignore_ament_install']
+[6.014s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_pkg) by extension 'ignore'
+[6.015s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_pkg) by extension 'ignore_ament_install'
+[6.016s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_pkg) by extensions ['colcon_pkg']
+[6.017s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_pkg) by extension 'colcon_pkg'
+[6.018s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_pkg) by extensions ['colcon_meta']
+[6.018s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_pkg) by extension 'colcon_meta'
+[6.019s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_pkg) by extensions ['ros']
+[6.019s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_pkg) by extension 'ros'
+[6.028s] DEBUG:colcon.colcon_core.package_identification:Package 'src/imu_pkg' with type 'ros.ament_python' and name 'imu_pkg'
+[6.030s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar) by extensions ['ignore', 'ignore_ament_install']
+[6.031s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar) by extension 'ignore'
+[6.032s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar) by extension 'ignore_ament_install'
+[6.034s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar) by extensions ['colcon_pkg']
+[6.035s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar) by extension 'colcon_pkg'
+[6.036s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar) by extensions ['colcon_meta']
+[6.037s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar) by extension 'colcon_meta'
+[6.038s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar) by extensions ['ros']
+[6.039s] Level 1:colcon.colcon_core.package_identification:_identify(src/lidar) by extension 'ros'
+[6.048s] DEBUG:colcon.colcon_core.package_identification:Package 'src/lidar' with type 'ros.ament_python' and name 'lidar'
+[6.050s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_control) by extensions ['ignore', 'ignore_ament_install']
+[6.051s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_control) by extension 'ignore'
+[6.052s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_control) by extension 'ignore_ament_install'
+[6.053s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_control) by extensions ['colcon_pkg']
+[6.054s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_control) by extension 'colcon_pkg'
+[6.055s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_control) by extensions ['colcon_meta']
+[6.055s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_control) by extension 'colcon_meta'
+[6.056s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_control) by extensions ['ros']
+[6.057s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_control) by extension 'ros'
+[6.067s] DEBUG:colcon.colcon_core.package_identification:Package 'src/motor_control' with type 'ros.ament_python' and name 'motor_control'
+[6.068s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_control_pkg) by extensions ['ignore', 'ignore_ament_install']
+[6.070s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_control_pkg) by extension 'ignore'
+[6.071s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_control_pkg) by extension 'ignore_ament_install'
+[6.072s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_control_pkg) by extensions ['colcon_pkg']
+[6.073s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_control_pkg) by extension 'colcon_pkg'
+[6.074s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_control_pkg) by extensions ['colcon_meta']
+[6.074s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_control_pkg) by extension 'colcon_meta'
+[6.075s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_control_pkg) by extensions ['ros']
+[6.076s] Level 1:colcon.colcon_core.package_identification:_identify(src/motor_control_pkg) by extension 'ros'
+[6.085s] DEBUG:colcon.colcon_core.package_identification:Package 'src/motor_control_pkg' with type 'ros.ament_python' and name 'motor_control_pkg'
+[6.086s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[6.086s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[6.087s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[6.088s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[6.088s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[6.515s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[6.515s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[6.553s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 7 installed packages in /home/ubuntu/robot_ws/install
+[6.575s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 274 installed packages in /opt/ros/humble
+[6.591s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[7.057s] Level 5:colcon.colcon_core.verb:set package 'gps' build argument 'cmake_args' from command line to 'None'
+[7.057s] Level 5:colcon.colcon_core.verb:set package 'gps' build argument 'cmake_target' from command line to 'None'
+[7.058s] Level 5:colcon.colcon_core.verb:set package 'gps' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[7.058s] Level 5:colcon.colcon_core.verb:set package 'gps' build argument 'cmake_clean_cache' from command line to 'False'
+[7.058s] Level 5:colcon.colcon_core.verb:set package 'gps' build argument 'cmake_clean_first' from command line to 'False'
+[7.059s] Level 5:colcon.colcon_core.verb:set package 'gps' build argument 'cmake_force_configure' from command line to 'False'
+[7.059s] Level 5:colcon.colcon_core.verb:set package 'gps' build argument 'ament_cmake_args' from command line to 'None'
+[7.059s] Level 5:colcon.colcon_core.verb:set package 'gps' build argument 'catkin_cmake_args' from command line to 'None'
+[7.059s] Level 5:colcon.colcon_core.verb:set package 'gps' build argument 'catkin_skip_building_tests' from command line to 'False'
+[7.060s] DEBUG:colcon.colcon_core.verb:Building package 'gps' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/robot_ws/build/gps', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/robot_ws/install/gps', 'merge_install': False, 'path': '/home/ubuntu/robot_ws/src/gps', 'symlink_install': False, 'test_result_base': None}
+[7.064s] Level 5:colcon.colcon_core.verb:set package 'gps_pkg' build argument 'cmake_args' from command line to 'None'
+[7.064s] Level 5:colcon.colcon_core.verb:set package 'gps_pkg' build argument 'cmake_target' from command line to 'None'
+[7.065s] Level 5:colcon.colcon_core.verb:set package 'gps_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[7.065s] Level 5:colcon.colcon_core.verb:set package 'gps_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[7.065s] Level 5:colcon.colcon_core.verb:set package 'gps_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[7.065s] Level 5:colcon.colcon_core.verb:set package 'gps_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[7.066s] Level 5:colcon.colcon_core.verb:set package 'gps_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[7.066s] Level 5:colcon.colcon_core.verb:set package 'gps_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[7.066s] Level 5:colcon.colcon_core.verb:set package 'gps_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[7.067s] DEBUG:colcon.colcon_core.verb:Building package 'gps_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/robot_ws/build/gps_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/robot_ws/install/gps_pkg', 'merge_install': False, 'path': '/home/ubuntu/robot_ws/src/gps_pkg', 'symlink_install': False, 'test_result_base': None}
+[7.070s] Level 5:colcon.colcon_core.verb:set package 'imu_pkg' build argument 'cmake_args' from command line to 'None'
+[7.071s] Level 5:colcon.colcon_core.verb:set package 'imu_pkg' build argument 'cmake_target' from command line to 'None'
+[7.071s] Level 5:colcon.colcon_core.verb:set package 'imu_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[7.072s] Level 5:colcon.colcon_core.verb:set package 'imu_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[7.072s] Level 5:colcon.colcon_core.verb:set package 'imu_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[7.072s] Level 5:colcon.colcon_core.verb:set package 'imu_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[7.072s] Level 5:colcon.colcon_core.verb:set package 'imu_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[7.073s] Level 5:colcon.colcon_core.verb:set package 'imu_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[7.073s] Level 5:colcon.colcon_core.verb:set package 'imu_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[7.073s] DEBUG:colcon.colcon_core.verb:Building package 'imu_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/robot_ws/build/imu_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/robot_ws/install/imu_pkg', 'merge_install': False, 'path': '/home/ubuntu/robot_ws/src/imu_pkg', 'symlink_install': False, 'test_result_base': None}
+[7.077s] Level 5:colcon.colcon_core.verb:set package 'lidar' build argument 'cmake_args' from command line to 'None'
+[7.078s] Level 5:colcon.colcon_core.verb:set package 'lidar' build argument 'cmake_target' from command line to 'None'
+[7.078s] Level 5:colcon.colcon_core.verb:set package 'lidar' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[7.078s] Level 5:colcon.colcon_core.verb:set package 'lidar' build argument 'cmake_clean_cache' from command line to 'False'
+[7.079s] Level 5:colcon.colcon_core.verb:set package 'lidar' build argument 'cmake_clean_first' from command line to 'False'
+[7.079s] Level 5:colcon.colcon_core.verb:set package 'lidar' build argument 'cmake_force_configure' from command line to 'False'
+[7.079s] Level 5:colcon.colcon_core.verb:set package 'lidar' build argument 'ament_cmake_args' from command line to 'None'
+[7.079s] Level 5:colcon.colcon_core.verb:set package 'lidar' build argument 'catkin_cmake_args' from command line to 'None'
+[7.080s] Level 5:colcon.colcon_core.verb:set package 'lidar' build argument 'catkin_skip_building_tests' from command line to 'False'
+[7.080s] DEBUG:colcon.colcon_core.verb:Building package 'lidar' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/robot_ws/build/lidar', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/robot_ws/install/lidar', 'merge_install': False, 'path': '/home/ubuntu/robot_ws/src/lidar', 'symlink_install': False, 'test_result_base': None}
+[7.084s] Level 5:colcon.colcon_core.verb:set package 'motor_control' build argument 'cmake_args' from command line to 'None'
+[7.084s] Level 5:colcon.colcon_core.verb:set package 'motor_control' build argument 'cmake_target' from command line to 'None'
+[7.085s] Level 5:colcon.colcon_core.verb:set package 'motor_control' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[7.085s] Level 5:colcon.colcon_core.verb:set package 'motor_control' build argument 'cmake_clean_cache' from command line to 'False'
+[7.085s] Level 5:colcon.colcon_core.verb:set package 'motor_control' build argument 'cmake_clean_first' from command line to 'False'
+[7.086s] Level 5:colcon.colcon_core.verb:set package 'motor_control' build argument 'cmake_force_configure' from command line to 'False'
+[7.086s] Level 5:colcon.colcon_core.verb:set package 'motor_control' build argument 'ament_cmake_args' from command line to 'None'
+[7.086s] Level 5:colcon.colcon_core.verb:set package 'motor_control' build argument 'catkin_cmake_args' from command line to 'None'
+[7.086s] Level 5:colcon.colcon_core.verb:set package 'motor_control' build argument 'catkin_skip_building_tests' from command line to 'False'
+[7.087s] DEBUG:colcon.colcon_core.verb:Building package 'motor_control' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/robot_ws/build/motor_control', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/robot_ws/install/motor_control', 'merge_install': False, 'path': '/home/ubuntu/robot_ws/src/motor_control', 'symlink_install': False, 'test_result_base': None}
+[7.090s] Level 5:colcon.colcon_core.verb:set package 'motor_control_pkg' build argument 'cmake_args' from command line to 'None'
+[7.091s] Level 5:colcon.colcon_core.verb:set package 'motor_control_pkg' build argument 'cmake_target' from command line to 'None'
+[7.091s] Level 5:colcon.colcon_core.verb:set package 'motor_control_pkg' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[7.092s] Level 5:colcon.colcon_core.verb:set package 'motor_control_pkg' build argument 'cmake_clean_cache' from command line to 'False'
+[7.092s] Level 5:colcon.colcon_core.verb:set package 'motor_control_pkg' build argument 'cmake_clean_first' from command line to 'False'
+[7.092s] Level 5:colcon.colcon_core.verb:set package 'motor_control_pkg' build argument 'cmake_force_configure' from command line to 'False'
+[7.092s] Level 5:colcon.colcon_core.verb:set package 'motor_control_pkg' build argument 'ament_cmake_args' from command line to 'None'
+[7.093s] Level 5:colcon.colcon_core.verb:set package 'motor_control_pkg' build argument 'catkin_cmake_args' from command line to 'None'
+[7.093s] Level 5:colcon.colcon_core.verb:set package 'motor_control_pkg' build argument 'catkin_skip_building_tests' from command line to 'False'
+[7.093s] DEBUG:colcon.colcon_core.verb:Building package 'motor_control_pkg' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/robot_ws/build/motor_control_pkg', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/robot_ws/install/motor_control_pkg', 'merge_install': False, 'path': '/home/ubuntu/robot_ws/src/motor_control_pkg', 'symlink_install': False, 'test_result_base': None}
+[7.097s] Level 5:colcon.colcon_core.verb:set package 'wit_ros2_imu' build argument 'cmake_args' from command line to 'None'
+[7.098s] Level 5:colcon.colcon_core.verb:set package 'wit_ros2_imu' build argument 'cmake_target' from command line to 'None'
+[7.098s] Level 5:colcon.colcon_core.verb:set package 'wit_ros2_imu' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[7.098s] Level 5:colcon.colcon_core.verb:set package 'wit_ros2_imu' build argument 'cmake_clean_cache' from command line to 'False'
+[7.098s] Level 5:colcon.colcon_core.verb:set package 'wit_ros2_imu' build argument 'cmake_clean_first' from command line to 'False'
+[7.099s] Level 5:colcon.colcon_core.verb:set package 'wit_ros2_imu' build argument 'cmake_force_configure' from command line to 'False'
+[7.099s] Level 5:colcon.colcon_core.verb:set package 'wit_ros2_imu' build argument 'ament_cmake_args' from command line to 'None'
+[7.099s] Level 5:colcon.colcon_core.verb:set package 'wit_ros2_imu' build argument 'catkin_cmake_args' from command line to 'None'
+[7.100s] Level 5:colcon.colcon_core.verb:set package 'wit_ros2_imu' build argument 'catkin_skip_building_tests' from command line to 'False'
+[7.100s] DEBUG:colcon.colcon_core.verb:Building package 'wit_ros2_imu' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/ubuntu/robot_ws/build/wit_ros2_imu', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/ubuntu/robot_ws/install/wit_ros2_imu', 'merge_install': False, 'path': '/home/ubuntu/robot_ws/src/imu', 'symlink_install': False, 'test_result_base': None}
+[7.101s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[7.109s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[7.112s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ubuntu/robot_ws/src/gps' with build type 'ament_python'
+[7.114s] Level 1:colcon.colcon_core.shell:create_environment_hook('gps', 'ament_prefix_path')
+[7.162s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[7.166s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/gps/share/gps/hook/ament_prefix_path.ps1'
+[7.175s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/robot_ws/install/gps/share/gps/hook/ament_prefix_path.dsv'
+[7.183s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/gps/share/gps/hook/ament_prefix_path.sh'
+[7.193s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[7.193s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[7.245s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ubuntu/robot_ws/src/gps_pkg' with build type 'ament_python'
+[7.247s] Level 1:colcon.colcon_core.shell:create_environment_hook('gps_pkg', 'ament_prefix_path')
+[7.250s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/gps_pkg/share/gps_pkg/hook/ament_prefix_path.ps1'
+[7.256s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/robot_ws/install/gps_pkg/share/gps_pkg/hook/ament_prefix_path.dsv'
+[7.261s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/gps_pkg/share/gps_pkg/hook/ament_prefix_path.sh'
+[7.268s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[7.269s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[7.311s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ubuntu/robot_ws/src/imu_pkg' with build type 'ament_python'
+[7.313s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_pkg', 'ament_prefix_path')
+[7.316s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/imu_pkg/share/imu_pkg/hook/ament_prefix_path.ps1'
+[7.322s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/robot_ws/install/imu_pkg/share/imu_pkg/hook/ament_prefix_path.dsv'
+[7.327s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/imu_pkg/share/imu_pkg/hook/ament_prefix_path.sh'
+[7.334s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[7.334s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[7.375s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ubuntu/robot_ws/src/lidar' with build type 'ament_python'
+[7.376s] Level 1:colcon.colcon_core.shell:create_environment_hook('lidar', 'ament_prefix_path')
+[7.380s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/lidar/share/lidar/hook/ament_prefix_path.ps1'
+[7.385s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/robot_ws/install/lidar/share/lidar/hook/ament_prefix_path.dsv'
+[7.391s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/lidar/share/lidar/hook/ament_prefix_path.sh'
+[7.397s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[7.398s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[11.046s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ubuntu/robot_ws/src/gps'
+[11.049s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[11.049s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[14.258s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ubuntu/robot_ws/src/gps_pkg'
+[14.260s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[14.261s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[17.498s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ubuntu/robot_ws/src/imu_pkg'
+[17.501s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[17.502s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[20.742s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ubuntu/robot_ws/src/lidar'
+[20.744s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[20.745s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[28.314s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/robot_ws/src/imu_pkg': PYTHONPATH=/home/ubuntu/robot_ws/build/imu_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/imu_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/imu_pkg build --build-base /home/ubuntu/robot_ws/build/imu_pkg/build install --record /home/ubuntu/robot_ws/build/imu_pkg/install.log --single-version-externally-managed install_data
+[28.369s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/robot_ws/src/gps_pkg': PYTHONPATH=/home/ubuntu/robot_ws/build/gps_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/gps_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/gps_pkg build --build-base /home/ubuntu/robot_ws/build/gps_pkg/build install --record /home/ubuntu/robot_ws/build/gps_pkg/install.log --single-version-externally-managed install_data
+[28.398s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/robot_ws/src/lidar': PYTHONPATH=/home/ubuntu/robot_ws/build/lidar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/lidar/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar build --build-base /home/ubuntu/robot_ws/build/lidar/build install --record /home/ubuntu/robot_ws/build/lidar/install.log --single-version-externally-managed install_data
+[28.423s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/robot_ws/src/gps': PYTHONPATH=/home/ubuntu/robot_ws/build/gps/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/gps/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/gps build --build-base /home/ubuntu/robot_ws/build/gps/build install --record /home/ubuntu/robot_ws/build/gps/install.log --single-version-externally-managed install_data
+[33.743s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/robot_ws/src/gps_pkg' returned '0': PYTHONPATH=/home/ubuntu/robot_ws/build/gps_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/gps_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/gps_pkg build --build-base /home/ubuntu/robot_ws/build/gps_pkg/build install --record /home/ubuntu/robot_ws/build/gps_pkg/install.log --single-version-externally-managed install_data
+[33.850s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/gps_pkg' for CMake module files
+[33.857s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/gps_pkg' for CMake config files
+[33.869s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/gps_pkg/lib'
+[33.872s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/gps_pkg/bin'
+[33.874s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/gps_pkg/lib/pkgconfig/gps_pkg.pc'
+[33.878s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/gps_pkg/lib/python3.10/site-packages'
+[33.880s] Level 1:colcon.colcon_core.shell:create_environment_hook('gps_pkg', 'pythonpath')
+[33.884s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/gps_pkg/share/gps_pkg/hook/pythonpath.ps1'
+[33.892s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/robot_ws/install/gps_pkg/share/gps_pkg/hook/pythonpath.dsv'
+[33.898s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/gps_pkg/share/gps_pkg/hook/pythonpath.sh'
+[33.907s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/gps_pkg/bin'
+[33.909s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(gps_pkg)
+[33.913s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/gps_pkg/share/gps_pkg/package.ps1'
+[33.932s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/robot_ws/install/gps_pkg/share/gps_pkg/package.dsv'
+[33.942s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/gps_pkg/share/gps_pkg/package.sh'
+[33.954s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/gps_pkg/share/gps_pkg/package.bash'
+[33.970s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/gps_pkg/share/gps_pkg/package.zsh'
+[33.986s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/robot_ws/install/gps_pkg/share/colcon-core/packages/gps_pkg)
+[34.000s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ubuntu/robot_ws/src/motor_control' with build type 'ament_python'
+[34.002s] Level 1:colcon.colcon_core.shell:create_environment_hook('motor_control', 'ament_prefix_path')
+[34.006s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/motor_control/share/motor_control/hook/ament_prefix_path.ps1'
+[34.015s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/robot_ws/install/motor_control/share/motor_control/hook/ament_prefix_path.dsv'
+[34.024s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/motor_control/share/motor_control/hook/ament_prefix_path.sh'
+[34.033s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[34.034s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[34.090s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/lidar' for CMake module files
+[34.097s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/robot_ws/src/lidar' returned '0': PYTHONPATH=/home/ubuntu/robot_ws/build/lidar/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/lidar/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/lidar build --build-base /home/ubuntu/robot_ws/build/lidar/build install --record /home/ubuntu/robot_ws/build/lidar/install.log --single-version-externally-managed install_data
+[34.104s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/lidar' for CMake config files
+[34.113s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/lidar/lib'
+[34.114s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/lidar/bin'
+[34.115s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/lidar/lib/pkgconfig/lidar.pc'
+[34.119s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/lidar/lib/python3.10/site-packages'
+[34.120s] Level 1:colcon.colcon_core.shell:create_environment_hook('lidar', 'pythonpath')
+[34.123s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/lidar/share/lidar/hook/pythonpath.ps1'
+[34.130s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/robot_ws/install/lidar/share/lidar/hook/pythonpath.dsv'
+[34.134s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/lidar/share/lidar/hook/pythonpath.sh'
+[34.142s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/lidar/bin'
+[34.143s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(lidar)
+[34.147s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/lidar/share/lidar/package.ps1'
+[34.152s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/robot_ws/install/lidar/share/lidar/package.dsv'
+[34.158s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/lidar/share/lidar/package.sh'
+[34.163s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/lidar/share/lidar/package.bash'
+[34.168s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/lidar/share/lidar/package.zsh'
+[34.172s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/robot_ws/install/lidar/share/colcon-core/packages/lidar)
+[34.180s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ubuntu/robot_ws/src/motor_control_pkg' with build type 'ament_python'
+[34.181s] Level 1:colcon.colcon_core.shell:create_environment_hook('motor_control_pkg', 'ament_prefix_path')
+[34.184s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/motor_control_pkg/share/motor_control_pkg/hook/ament_prefix_path.ps1'
+[34.189s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/robot_ws/install/motor_control_pkg/share/motor_control_pkg/hook/ament_prefix_path.dsv'
+[34.194s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/motor_control_pkg/share/motor_control_pkg/hook/ament_prefix_path.sh'
+[34.201s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[34.202s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[34.247s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/gps' for CMake module files
+[34.252s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/robot_ws/src/gps' returned '0': PYTHONPATH=/home/ubuntu/robot_ws/build/gps/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/gps/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/gps build --build-base /home/ubuntu/robot_ws/build/gps/build install --record /home/ubuntu/robot_ws/build/gps/install.log --single-version-externally-managed install_data
+[34.259s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/gps' for CMake config files
+[34.267s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/gps/lib'
+[34.268s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/gps/bin'
+[34.269s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/gps/lib/pkgconfig/gps.pc'
+[34.271s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/gps/lib/python3.10/site-packages'
+[34.272s] Level 1:colcon.colcon_core.shell:create_environment_hook('gps', 'pythonpath')
+[34.275s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/gps/share/gps/hook/pythonpath.ps1'
+[34.280s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/robot_ws/install/gps/share/gps/hook/pythonpath.dsv'
+[34.285s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/gps/share/gps/hook/pythonpath.sh'
+[34.292s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/gps/bin'
+[34.292s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(gps)
+[34.296s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/gps/share/gps/package.ps1'
+[34.301s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/robot_ws/install/gps/share/gps/package.dsv'
+[34.306s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/gps/share/gps/package.sh'
+[34.311s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/gps/share/gps/package.bash'
+[34.316s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/gps/share/gps/package.zsh'
+[34.320s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/robot_ws/install/gps/share/colcon-core/packages/gps)
+[34.329s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/ubuntu/robot_ws/src/imu' with build type 'ament_python'
+[34.330s] Level 1:colcon.colcon_core.shell:create_environment_hook('wit_ros2_imu', 'ament_prefix_path')
+[34.334s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/wit_ros2_imu/share/wit_ros2_imu/hook/ament_prefix_path.ps1'
+[34.341s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/robot_ws/install/wit_ros2_imu/share/wit_ros2_imu/hook/ament_prefix_path.dsv'
+[34.346s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/wit_ros2_imu/share/wit_ros2_imu/hook/ament_prefix_path.sh'
+[34.353s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[34.354s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[37.621s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ubuntu/robot_ws/src/motor_control'
+[37.624s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[37.625s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[37.670s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/imu_pkg' for CMake module files
+[37.676s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/robot_ws/src/imu_pkg' returned '0': PYTHONPATH=/home/ubuntu/robot_ws/build/imu_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/imu_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/imu_pkg build --build-base /home/ubuntu/robot_ws/build/imu_pkg/build install --record /home/ubuntu/robot_ws/build/imu_pkg/install.log --single-version-externally-managed install_data
+[37.682s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/imu_pkg' for CMake config files
+[37.690s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/imu_pkg/lib'
+[37.692s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/imu_pkg/bin'
+[37.693s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/imu_pkg/lib/pkgconfig/imu_pkg.pc'
+[37.696s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/imu_pkg/lib/python3.10/site-packages'
+[37.697s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_pkg', 'pythonpath')
+[37.700s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/imu_pkg/share/imu_pkg/hook/pythonpath.ps1'
+[37.705s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/robot_ws/install/imu_pkg/share/imu_pkg/hook/pythonpath.dsv'
+[37.709s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/imu_pkg/share/imu_pkg/hook/pythonpath.sh'
+[37.716s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/imu_pkg/bin'
+[37.717s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(imu_pkg)
+[37.721s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/imu_pkg/share/imu_pkg/package.ps1'
+[37.726s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/robot_ws/install/imu_pkg/share/imu_pkg/package.dsv'
+[37.731s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/imu_pkg/share/imu_pkg/package.sh'
+[37.735s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/imu_pkg/share/imu_pkg/package.bash'
+[37.740s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/imu_pkg/share/imu_pkg/package.zsh'
+[37.744s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/robot_ws/install/imu_pkg/share/colcon-core/packages/imu_pkg)
+[40.990s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ubuntu/robot_ws/src/motor_control_pkg'
+[40.993s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[40.994s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[44.271s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/ubuntu/robot_ws/src/imu'
+[44.273s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[44.274s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[49.692s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/robot_ws/src/motor_control': PYTHONPATH=/home/ubuntu/robot_ws/build/motor_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/motor_control build --build-base /home/ubuntu/robot_ws/build/motor_control/build install --record /home/ubuntu/robot_ws/build/motor_control/install.log --single-version-externally-managed install_data
+[49.771s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/robot_ws/src/motor_control_pkg': PYTHONPATH=/home/ubuntu/robot_ws/build/motor_control_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/motor_control_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/motor_control_pkg build --build-base /home/ubuntu/robot_ws/build/motor_control_pkg/build install --record /home/ubuntu/robot_ws/build/motor_control_pkg/install.log --single-version-externally-managed install_data
+[49.796s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/ubuntu/robot_ws/src/imu': PYTHONPATH=/home/ubuntu/robot_ws/build/wit_ros2_imu/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/wit_ros2_imu/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/wit_ros2_imu build --build-base /home/ubuntu/robot_ws/build/wit_ros2_imu/build install --record /home/ubuntu/robot_ws/build/wit_ros2_imu/install.log --install-scripts $base/lib/wit_ros2_imu --single-version-externally-managed install_data
+[54.344s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/motor_control' for CMake module files
+[54.354s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/robot_ws/src/motor_control' returned '0': PYTHONPATH=/home/ubuntu/robot_ws/build/motor_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/motor_control build --build-base /home/ubuntu/robot_ws/build/motor_control/build install --record /home/ubuntu/robot_ws/build/motor_control/install.log --single-version-externally-managed install_data
+[54.362s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/motor_control' for CMake config files
+[54.378s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/motor_control/lib'
+[54.381s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/motor_control/bin'
+[54.383s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/motor_control/lib/pkgconfig/motor_control.pc'
+[54.386s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages'
+[54.387s] Level 1:colcon.colcon_core.shell:create_environment_hook('motor_control', 'pythonpath')
+[54.390s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/motor_control/share/motor_control/hook/pythonpath.ps1'
+[54.395s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/robot_ws/install/motor_control/share/motor_control/hook/pythonpath.dsv'
+[54.401s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/motor_control/share/motor_control/hook/pythonpath.sh'
+[54.410s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/motor_control/bin'
+[54.411s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(motor_control)
+[54.415s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/motor_control/share/motor_control/package.ps1'
+[54.422s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/robot_ws/install/motor_control/share/motor_control/package.dsv'
+[54.428s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/motor_control/share/motor_control/package.sh'
+[54.435s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/motor_control/share/motor_control/package.bash'
+[54.440s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/motor_control/share/motor_control/package.zsh'
+[54.445s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/robot_ws/install/motor_control/share/colcon-core/packages/motor_control)
+[54.457s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/motor_control_pkg' for CMake module files
+[54.465s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/robot_ws/src/motor_control_pkg' returned '0': PYTHONPATH=/home/ubuntu/robot_ws/build/motor_control_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/motor_control_pkg/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/motor_control_pkg build --build-base /home/ubuntu/robot_ws/build/motor_control_pkg/build install --record /home/ubuntu/robot_ws/build/motor_control_pkg/install.log --single-version-externally-managed install_data
+[54.469s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/motor_control_pkg' for CMake config files
+[54.477s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/motor_control_pkg/lib'
+[54.478s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/motor_control_pkg/bin'
+[54.480s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/motor_control_pkg/lib/pkgconfig/motor_control_pkg.pc'
+[54.483s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/motor_control_pkg/lib/python3.10/site-packages'
+[54.484s] Level 1:colcon.colcon_core.shell:create_environment_hook('motor_control_pkg', 'pythonpath')
+[54.486s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/motor_control_pkg/share/motor_control_pkg/hook/pythonpath.ps1'
+[54.491s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/robot_ws/install/motor_control_pkg/share/motor_control_pkg/hook/pythonpath.dsv'
+[54.495s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/motor_control_pkg/share/motor_control_pkg/hook/pythonpath.sh'
+[54.502s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/motor_control_pkg/bin'
+[54.503s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(motor_control_pkg)
+[54.506s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/motor_control_pkg/share/motor_control_pkg/package.ps1'
+[54.511s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/robot_ws/install/motor_control_pkg/share/motor_control_pkg/package.dsv'
+[54.516s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/motor_control_pkg/share/motor_control_pkg/package.sh'
+[54.521s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/motor_control_pkg/share/motor_control_pkg/package.bash'
+[54.525s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/motor_control_pkg/share/motor_control_pkg/package.zsh'
+[54.529s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/robot_ws/install/motor_control_pkg/share/colcon-core/packages/motor_control_pkg)
+[54.535s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/wit_ros2_imu' for CMake module files
+[54.543s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/ubuntu/robot_ws/src/imu' returned '0': PYTHONPATH=/home/ubuntu/robot_ws/build/wit_ros2_imu/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/wit_ros2_imu/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/wit_ros2_imu build --build-base /home/ubuntu/robot_ws/build/wit_ros2_imu/build install --record /home/ubuntu/robot_ws/build/wit_ros2_imu/install.log --install-scripts $base/lib/wit_ros2_imu --single-version-externally-managed install_data
+[54.546s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/wit_ros2_imu' for CMake config files
+[54.554s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/wit_ros2_imu/lib'
+[54.556s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/wit_ros2_imu/bin'
+[54.557s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/wit_ros2_imu/lib/pkgconfig/wit_ros2_imu.pc'
+[54.559s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/wit_ros2_imu/lib/python3.10/site-packages'
+[54.560s] Level 1:colcon.colcon_core.shell:create_environment_hook('wit_ros2_imu', 'pythonpath')
+[54.563s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/wit_ros2_imu/share/wit_ros2_imu/hook/pythonpath.ps1'
+[54.568s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/ubuntu/robot_ws/install/wit_ros2_imu/share/wit_ros2_imu/hook/pythonpath.dsv'
+[54.572s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/ubuntu/robot_ws/install/wit_ros2_imu/share/wit_ros2_imu/hook/pythonpath.sh'
+[54.578s] Level 1:colcon.colcon_core.environment:checking '/home/ubuntu/robot_ws/install/wit_ros2_imu/bin'
+[54.579s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(wit_ros2_imu)
+[54.582s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/wit_ros2_imu/share/wit_ros2_imu/package.ps1'
+[54.588s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/ubuntu/robot_ws/install/wit_ros2_imu/share/wit_ros2_imu/package.dsv'
+[54.593s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/wit_ros2_imu/share/wit_ros2_imu/package.sh'
+[54.599s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/wit_ros2_imu/share/wit_ros2_imu/package.bash'
+[54.603s] INFO:colcon.colcon_core.shell:Creating package script '/home/ubuntu/robot_ws/install/wit_ros2_imu/share/wit_ros2_imu/package.zsh'
+[54.607s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/ubuntu/robot_ws/install/wit_ros2_imu/share/colcon-core/packages/wit_ros2_imu)
+[54.610s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[54.613s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[54.614s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[54.615s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[54.701s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[54.702s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[54.703s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[54.703s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[54.897s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[54.898s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[54.901s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/robot_ws/install/local_setup.ps1'
+[54.915s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ubuntu/robot_ws/install/_local_setup_util_ps1.py'
+[54.936s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/robot_ws/install/setup.ps1'
+[54.951s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/robot_ws/install/local_setup.sh'
+[54.961s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/ubuntu/robot_ws/install/_local_setup_util_sh.py'
+[54.968s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/robot_ws/install/setup.sh'
+[54.986s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/robot_ws/install/local_setup.bash'
+[54.997s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/robot_ws/install/setup.bash'
+[55.014s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/ubuntu/robot_ws/install/local_setup.zsh'
+[55.022s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/ubuntu/robot_ws/install/setup.zsh'

@@ -1,0 +1,37 @@
+[21.720s] Invoking command in '/home/ubuntu/robot_ws/src/gps': PYTHONPATH=/home/ubuntu/robot_ws/build/gps/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/gps/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/gps build --build-base /home/ubuntu/robot_ws/build/gps/build install --record /home/ubuntu/robot_ws/build/gps/install.log --single-version-externally-managed install_data
+[25.803s] running egg_info
+[25.811s] creating ../../build/gps/gps.egg-info
+[25.813s] writing ../../build/gps/gps.egg-info/PKG-INFO
+[25.815s] writing dependency_links to ../../build/gps/gps.egg-info/dependency_links.txt
+[25.819s] writing entry points to ../../build/gps/gps.egg-info/entry_points.txt
+[25.824s] writing requirements to ../../build/gps/gps.egg-info/requires.txt
+[25.825s] writing top-level names to ../../build/gps/gps.egg-info/top_level.txt
+[25.826s] writing manifest file '../../build/gps/gps.egg-info/SOURCES.txt'
+[25.849s] reading manifest file '../../build/gps/gps.egg-info/SOURCES.txt'
+[25.871s] writing manifest file '../../build/gps/gps.egg-info/SOURCES.txt'
+[25.873s] running build
+[25.874s] running build_py
+[25.883s] creating /home/ubuntu/robot_ws/build/gps/build
+[25.884s] creating /home/ubuntu/robot_ws/build/gps/build/lib
+[25.886s] creating /home/ubuntu/robot_ws/build/gps/build/lib/gps
+[25.887s] copying gps/__init__.py -> /home/ubuntu/robot_ws/build/gps/build/lib/gps
+[25.889s] copying gps/gps_node.py -> /home/ubuntu/robot_ws/build/gps/build/lib/gps
+[25.890s] running install
+[25.901s] running install_lib
+[25.902s] creating /home/ubuntu/robot_ws/install/gps/lib/python3.10/site-packages/gps
+[25.907s] copying /home/ubuntu/robot_ws/build/gps/build/lib/gps/__init__.py -> /home/ubuntu/robot_ws/install/gps/lib/python3.10/site-packages/gps
+[25.909s] copying /home/ubuntu/robot_ws/build/gps/build/lib/gps/gps_node.py -> /home/ubuntu/robot_ws/install/gps/lib/python3.10/site-packages/gps
+[25.931s] byte-compiling /home/ubuntu/robot_ws/install/gps/lib/python3.10/site-packages/gps/__init__.py to __init__.cpython-310.pyc
+[25.936s] byte-compiling /home/ubuntu/robot_ws/install/gps/lib/python3.10/site-packages/gps/gps_node.py to gps_node.cpython-310.pyc
+[25.956s] running install_data
+[25.958s] creating /home/ubuntu/robot_ws/install/gps/share/ament_index
+[25.965s] creating /home/ubuntu/robot_ws/install/gps/share/ament_index/resource_index
+[25.973s] creating /home/ubuntu/robot_ws/install/gps/share/ament_index/resource_index/packages
+[25.981s] copying resource/gps -> /home/ubuntu/robot_ws/install/gps/share/ament_index/resource_index/packages
+[25.983s] copying package.xml -> /home/ubuntu/robot_ws/install/gps/share/gps
+[25.994s] running install_egg_info
+[26.001s] Copying ../../build/gps/gps.egg-info to /home/ubuntu/robot_ws/install/gps/lib/python3.10/site-packages/gps-0.0.0-py3.10.egg-info
+[26.024s] running install_scripts
+[26.250s] Installing gps_node script to /home/ubuntu/robot_ws/install/gps/lib/gps
+[26.259s] writing list of installed files to '/home/ubuntu/robot_ws/build/gps/install.log'
+[26.751s] Invoked command in '/home/ubuntu/robot_ws/src/gps' returned '0': PYTHONPATH=/home/ubuntu/robot_ws/build/gps/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/gps/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/gps build --build-base /home/ubuntu/robot_ws/build/gps/build install --record /home/ubuntu/robot_ws/build/gps/install.log --single-version-externally-managed install_data

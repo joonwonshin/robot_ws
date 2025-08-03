@@ -1,0 +1,124 @@
+[0.000000] (-) TimerEvent: {}
+[0.004090] (bringup) JobQueued: {'identifier': 'bringup', 'dependencies': OrderedDict()}
+[0.005383] (gps) JobQueued: {'identifier': 'gps', 'dependencies': OrderedDict()}
+[0.005877] (gps_pkg) JobQueued: {'identifier': 'gps_pkg', 'dependencies': OrderedDict()}
+[0.006653] (imu_pkg) JobQueued: {'identifier': 'imu_pkg', 'dependencies': OrderedDict()}
+[0.007128] (lidar) JobQueued: {'identifier': 'lidar', 'dependencies': OrderedDict()}
+[0.007581] (motor_control) JobQueued: {'identifier': 'motor_control', 'dependencies': OrderedDict()}
+[0.007916] (motor_control_pkg) JobQueued: {'identifier': 'motor_control_pkg', 'dependencies': OrderedDict()}
+[0.008173] (wit_ros2_imu) JobQueued: {'identifier': 'wit_ros2_imu', 'dependencies': OrderedDict()}
+[0.008428] (bringup) JobStarted: {'identifier': 'bringup'}
+[0.096860] (-) TimerEvent: {}
+[0.113084] (gps) JobStarted: {'identifier': 'gps'}
+[0.179071] (gps_pkg) JobStarted: {'identifier': 'gps_pkg'}
+[0.197140] (-) TimerEvent: {}
+[0.243841] (imu_pkg) JobStarted: {'identifier': 'imu_pkg'}
+[0.297399] (-) TimerEvent: {}
+[0.398778] (-) TimerEvent: {}
+[0.500277] (-) TimerEvent: {}
+[0.601559] (-) TimerEvent: {}
+[0.702928] (-) TimerEvent: {}
+[0.804410] (-) TimerEvent: {}
+[0.905806] (-) TimerEvent: {}
+[1.007320] (-) TimerEvent: {}
+[1.108793] (-) TimerEvent: {}
+[1.210209] (-) TimerEvent: {}
+[1.311716] (-) TimerEvent: {}
+[1.413100] (-) TimerEvent: {}
+[1.514523] (-) TimerEvent: {}
+[1.615927] (-) TimerEvent: {}
+[1.717305] (-) TimerEvent: {}
+[1.818687] (-) TimerEvent: {}
+[1.920162] (-) TimerEvent: {}
+[2.021544] (-) TimerEvent: {}
+[2.123012] (-) TimerEvent: {}
+[2.224421] (-) TimerEvent: {}
+[2.325846] (-) TimerEvent: {}
+[2.427334] (-) TimerEvent: {}
+[2.528757] (-) TimerEvent: {}
+[2.630117] (-) TimerEvent: {}
+[2.731653] (-) TimerEvent: {}
+[2.833027] (-) TimerEvent: {}
+[2.934494] (-) TimerEvent: {}
+[3.035906] (-) TimerEvent: {}
+[3.137293] (-) TimerEvent: {}
+[3.238678] (-) TimerEvent: {}
+[3.340167] (-) TimerEvent: {}
+[3.441765] (-) TimerEvent: {}
+[3.543354] (-) TimerEvent: {}
+[3.645026] (-) TimerEvent: {}
+[3.746716] (-) TimerEvent: {}
+[3.755584] (bringup) StderrLine: {'line': b'Traceback (most recent call last):\n  File "/usr/lib/python3/dist-packages/colcon_core/executor/__init__.py", line 91, in __call__\n    rc = await self.task(*args, **kwargs)\n  File "/usr/lib/python3/dist-packages/colcon_core/task/__init__.py", line 93, in __call__\n    return await task_method(*args, **kwargs)\n  File "/usr/lib/python3/dist-packages/colcon_ros/task/ament_python/build.py", line 51, in build\n    setup_py_data = get_setup_data(self.context.pkg, env)\n  File "/usr/lib/python3/dist-packages/colcon_core/task/python/__init__.py", line 20, in get_setup_data\n    return dict(pkg.metadata[key](env))\n  File "/usr/lib/python3/dist-packages/colcon_ros/package_augmentation/ros_ament_python.py", line 57, in getter\n    return get_setup_information(\n  File "/usr/lib/python3/dist-packages/colcon_python_setup_py/package_identification/python_setup_py.py", line 249, in get_setup_information\n    _setup_information_cache[hashable_env] = _get_setup_information(\n  File "/usr/lib/python3/dist-packages/colcon_python_setup_py/package_identification/python_setup_py.py", line 296, in _get_setup_information\n    result = subprocess.run(\n  File "/usr/lib/python3.10/subprocess.py", line 526, in run\n    raise CalledProcessError(retcode, process.args,\nsubprocess.CalledProcessError: Command \'[\'/usr/bin/python3\', \'-c\', \'import sys;from contextlib import suppress;exec("with suppress(ImportError):    from setuptools.extern.packaging.specifiers    import SpecifierSet");exec("with suppress(ImportError):    from packaging.specifiers import SpecifierSet");from distutils.core import run_setup;dist = run_setup(    \\\'setup.py\\\', script_args=(\\\'--dry-run\\\',), stop_after=\\\'config\\\');skip_keys = (\\\'cmdclass\\\', \\\'distclass\\\', \\\'ext_modules\\\', \\\'metadata\\\');data = {    key: value for key, value in dist.__dict__.items()     if (        not key.startswith(\\\'_\\\') and         not callable(value) and         key not in skip_keys and         key not in dist.display_option_names    )};data[\\\'metadata\\\'] = {    k: v for k, v in dist.metadata.__dict__.items()     if k not in (\\\'license_files\\\', \\\'provides_extras\\\')};sys.stdout.buffer.write(repr(data).encode(\\\'utf-8\\\'))\']\' returned non-zero exit status 1.\n'}
+[3.767439] (bringup) JobEnded: {'identifier': 'bringup', 'rc': 1}
+[3.847125] (-) TimerEvent: {}
+[3.948689] (-) TimerEvent: {}
+[4.050131] (-) TimerEvent: {}
+[4.151596] (-) TimerEvent: {}
+[4.253006] (-) TimerEvent: {}
+[4.354427] (-) TimerEvent: {}
+[4.455906] (-) TimerEvent: {}
+[4.557395] (-) TimerEvent: {}
+[4.658805] (-) TimerEvent: {}
+[4.760497] (-) TimerEvent: {}
+[4.862630] (-) TimerEvent: {}
+[4.964080] (-) TimerEvent: {}
+[5.065490] (-) TimerEvent: {}
+[5.166772] (-) TimerEvent: {}
+[5.268179] (-) TimerEvent: {}
+[5.369665] (-) TimerEvent: {}
+[5.471084] (-) TimerEvent: {}
+[5.572532] (-) TimerEvent: {}
+[5.673870] (-) TimerEvent: {}
+[5.775166] (-) TimerEvent: {}
+[5.876707] (-) TimerEvent: {}
+[5.978190] (-) TimerEvent: {}
+[6.079677] (-) TimerEvent: {}
+[6.181097] (-) TimerEvent: {}
+[6.282588] (-) TimerEvent: {}
+[6.384043] (-) TimerEvent: {}
+[6.485404] (-) TimerEvent: {}
+[6.586811] (-) TimerEvent: {}
+[6.688315] (-) TimerEvent: {}
+[6.789882] (-) TimerEvent: {}
+[6.891731] (-) TimerEvent: {}
+[6.993301] (-) TimerEvent: {}
+[7.095419] (-) TimerEvent: {}
+[7.196835] (-) TimerEvent: {}
+[7.298343] (-) TimerEvent: {}
+[7.399938] (-) TimerEvent: {}
+[7.501521] (-) TimerEvent: {}
+[7.602936] (-) TimerEvent: {}
+[7.704469] (-) TimerEvent: {}
+[7.805938] (-) TimerEvent: {}
+[7.907444] (-) TimerEvent: {}
+[8.008958] (-) TimerEvent: {}
+[8.110342] (-) TimerEvent: {}
+[8.211910] (-) TimerEvent: {}
+[8.313367] (-) TimerEvent: {}
+[8.414684] (-) TimerEvent: {}
+[8.516195] (-) TimerEvent: {}
+[8.617633] (-) TimerEvent: {}
+[8.719019] (-) TimerEvent: {}
+[8.820577] (-) TimerEvent: {}
+[8.921970] (-) TimerEvent: {}
+[9.023321] (-) TimerEvent: {}
+[9.124782] (-) TimerEvent: {}
+[9.226133] (-) TimerEvent: {}
+[9.327624] (-) TimerEvent: {}
+[9.428997] (-) TimerEvent: {}
+[9.530412] (-) TimerEvent: {}
+[9.631917] (-) TimerEvent: {}
+[9.733351] (-) TimerEvent: {}
+[9.834858] (-) TimerEvent: {}
+[9.936552] (-) TimerEvent: {}
+[10.038246] (-) TimerEvent: {}
+[10.140125] (-) TimerEvent: {}
+[10.236936] (gps) JobEnded: {'identifier': 'gps', 'rc': 'SIGINT'}
+[10.244460] (-) TimerEvent: {}
+[10.245431] (gps_pkg) JobEnded: {'identifier': 'gps_pkg', 'rc': 'SIGINT'}
+[10.248988] (imu_pkg) JobEnded: {'identifier': 'imu_pkg', 'rc': 'SIGINT'}
+[10.257113] (lidar) JobSkipped: {'identifier': 'lidar'}
+[10.257692] (motor_control) JobSkipped: {'identifier': 'motor_control'}
+[10.258042] (motor_control_pkg) JobSkipped: {'identifier': 'motor_control_pkg'}
+[10.258281] (wit_ros2_imu) JobSkipped: {'identifier': 'wit_ros2_imu'}
+[10.258477] (-) EventReactorShutdown: {}

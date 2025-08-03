@@ -1,0 +1,37 @@
+[19.122s] Invoking command in '/home/ubuntu/robot_ws/src/motor_control': PYTHONPATH=/home/ubuntu/robot_ws/build/motor_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/motor_control build --build-base /home/ubuntu/robot_ws/build/motor_control/build install --record /home/ubuntu/robot_ws/build/motor_control/install.log --single-version-externally-managed install_data
+[23.247s] running egg_info
+[23.256s] writing ../../build/motor_control/motor_control.egg-info/PKG-INFO
+[23.265s] writing dependency_links to ../../build/motor_control/motor_control.egg-info/dependency_links.txt
+[23.267s] writing entry points to ../../build/motor_control/motor_control.egg-info/entry_points.txt
+[23.270s] writing requirements to ../../build/motor_control/motor_control.egg-info/requires.txt
+[23.275s] writing top-level names to ../../build/motor_control/motor_control.egg-info/top_level.txt
+[23.315s] reading manifest file '../../build/motor_control/motor_control.egg-info/SOURCES.txt'
+[23.323s] writing manifest file '../../build/motor_control/motor_control.egg-info/SOURCES.txt'
+[23.324s] running build
+[23.325s] running build_py
+[23.330s] copying motor_control/stm_com_teleop.py -> /home/ubuntu/robot_ws/build/motor_control/build/lib/motor_control
+[23.344s] running install
+[23.351s] running install_lib
+[23.380s] copying /home/ubuntu/robot_ws/build/motor_control/build/lib/motor_control/stm_com_teleop.py -> /home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages/motor_control
+[23.407s] byte-compiling /home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages/motor_control/stm_com_teleop.py to stm_com_teleop.cpython-310.pyc
+[23.428s]   File "/home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages/motor_control/stm_com_teleop.py", line 43
+[23.431s]     'f': 'S'
+[23.435s]        ^
+[23.436s] SyntaxError: invalid syntax
+[23.438s] 
+[23.444s] running install_data
+[23.459s] running install_egg_info
+[23.500s] removing '/home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages/motor_control-0.0.0-py3.10.egg-info' (and everything under it)
+[23.509s] Copying ../../build/motor_control/motor_control.egg-info to /home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages/motor_control-0.0.0-py3.10.egg-info
+[23.535s] running install_scripts
+[23.910s] Installing motor_control script to /home/ubuntu/robot_ws/install/motor_control/lib/motor_control
+[23.916s] Installing motor_control_gps script to /home/ubuntu/robot_ws/install/motor_control/lib/motor_control
+[23.923s] Installing motor_control_imu script to /home/ubuntu/robot_ws/install/motor_control/lib/motor_control
+[23.929s] Installing motor_control_imu_walk script to /home/ubuntu/robot_ws/install/motor_control/lib/motor_control
+[23.936s] Installing motor_final script to /home/ubuntu/robot_ws/install/motor_control/lib/motor_control
+[23.956s] Installing stm_com script to /home/ubuntu/robot_ws/install/motor_control/lib/motor_control
+[23.961s] Installing stm_com_long script to /home/ubuntu/robot_ws/install/motor_control/lib/motor_control
+[23.966s] Installing stm_com_teleop script to /home/ubuntu/robot_ws/install/motor_control/lib/motor_control
+[23.976s] Installing uart script to /home/ubuntu/robot_ws/install/motor_control/lib/motor_control
+[23.985s] writing list of installed files to '/home/ubuntu/robot_ws/build/motor_control/install.log'
+[24.472s] Invoked command in '/home/ubuntu/robot_ws/src/motor_control' returned '0': PYTHONPATH=/home/ubuntu/robot_ws/build/motor_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/motor_control build --build-base /home/ubuntu/robot_ws/build/motor_control/build install --record /home/ubuntu/robot_ws/build/motor_control/install.log --single-version-externally-managed install_data

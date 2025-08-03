@@ -1,0 +1,28 @@
+[21.349s] Invoking command in '/home/ubuntu/robot_ws/src/motor_control': PYTHONPATH=/home/ubuntu/robot_ws/build/motor_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/motor_control build --build-base /home/ubuntu/robot_ws/build/motor_control/build install --record /home/ubuntu/robot_ws/build/motor_control/install.log --single-version-externally-managed install_data
+[25.504s] running egg_info
+[25.513s] writing ../../build/motor_control/motor_control.egg-info/PKG-INFO
+[25.522s] writing dependency_links to ../../build/motor_control/motor_control.egg-info/dependency_links.txt
+[25.525s] writing entry points to ../../build/motor_control/motor_control.egg-info/entry_points.txt
+[25.527s] writing requirements to ../../build/motor_control/motor_control.egg-info/requires.txt
+[25.533s] writing top-level names to ../../build/motor_control/motor_control.egg-info/top_level.txt
+[25.562s] reading manifest file '../../build/motor_control/motor_control.egg-info/SOURCES.txt'
+[25.573s] writing manifest file '../../build/motor_control/motor_control.egg-info/SOURCES.txt'
+[25.574s] running build
+[25.578s] running build_py
+[25.592s] copying motor_control/stm_com_long.py -> /home/ubuntu/robot_ws/build/motor_control/build/lib/motor_control
+[25.593s] running install
+[25.594s] running install_lib
+[25.621s] copying /home/ubuntu/robot_ws/build/motor_control/build/lib/motor_control/stm_com_long.py -> /home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages/motor_control
+[25.644s] byte-compiling /home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages/motor_control/stm_com_long.py to stm_com_long.cpython-310.pyc
+[25.649s] running install_data
+[25.650s] running install_egg_info
+[25.673s] removing '/home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages/motor_control-0.0.0-py3.10.egg-info' (and everything under it)
+[25.675s] Copying ../../build/motor_control/motor_control.egg-info to /home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages/motor_control-0.0.0-py3.10.egg-info
+[25.725s] running install_scripts
+[25.956s] Installing motor_control_gps script to /home/ubuntu/robot_ws/install/motor_control/lib/motor_control
+[25.962s] Installing motor_control_imu script to /home/ubuntu/robot_ws/install/motor_control/lib/motor_control
+[25.967s] Installing stm_com script to /home/ubuntu/robot_ws/install/motor_control/lib/motor_control
+[25.970s] Installing stm_com_long script to /home/ubuntu/robot_ws/install/motor_control/lib/motor_control
+[25.972s] Installing uart script to /home/ubuntu/robot_ws/install/motor_control/lib/motor_control
+[25.982s] writing list of installed files to '/home/ubuntu/robot_ws/build/motor_control/install.log'
+[26.473s] Invoked command in '/home/ubuntu/robot_ws/src/motor_control' returned '0': PYTHONPATH=/home/ubuntu/robot_ws/build/motor_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/motor_control build --build-base /home/ubuntu/robot_ws/build/motor_control/build install --record /home/ubuntu/robot_ws/build/motor_control/install.log --single-version-externally-managed install_data

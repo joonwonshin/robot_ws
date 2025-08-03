@@ -1,0 +1,6 @@
+[console_scripts]
+fake_motor_control = motor_control_pkg.fake_motor_controller:main
+motor_control = motor_control_pkg.motor_controller:main
+motor_control_gps_imu = motor_control_pkg.motor_controller_gps_imu:main
+motor_control_imu = motor_control_pkg.motor_controller_imu:main
+

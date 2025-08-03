@@ -1,0 +1,35 @@
+running egg_info
+creating ../../build/lidar/lidar.egg-info
+writing ../../build/lidar/lidar.egg-info/PKG-INFO
+writing dependency_links to ../../build/lidar/lidar.egg-info/dependency_links.txt
+writing entry points to ../../build/lidar/lidar.egg-info/entry_points.txt
+writing requirements to ../../build/lidar/lidar.egg-info/requires.txt
+writing top-level names to ../../build/lidar/lidar.egg-info/top_level.txt
+writing manifest file '../../build/lidar/lidar.egg-info/SOURCES.txt'
+reading manifest file '../../build/lidar/lidar.egg-info/SOURCES.txt'
+writing manifest file '../../build/lidar/lidar.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/ubuntu/robot_ws/build/lidar/build
+creating /home/ubuntu/robot_ws/build/lidar/build/lib
+creating /home/ubuntu/robot_ws/build/lidar/build/lib/lidar
+copying lidar/__init__.py -> /home/ubuntu/robot_ws/build/lidar/build/lib/lidar
+copying lidar/avoid_obstacle.py -> /home/ubuntu/robot_ws/build/lidar/build/lib/lidar
+running install
+running install_lib
+creating /home/ubuntu/robot_ws/install/lidar/lib/python3.10/site-packages/lidar
+copying /home/ubuntu/robot_ws/build/lidar/build/lib/lidar/__init__.py -> /home/ubuntu/robot_ws/install/lidar/lib/python3.10/site-packages/lidar
+copying /home/ubuntu/robot_ws/build/lidar/build/lib/lidar/avoid_obstacle.py -> /home/ubuntu/robot_ws/install/lidar/lib/python3.10/site-packages/lidar
+byte-compiling /home/ubuntu/robot_ws/install/lidar/lib/python3.10/site-packages/lidar/__init__.py to __init__.cpython-310.pyc
+byte-compiling /home/ubuntu/robot_ws/install/lidar/lib/python3.10/site-packages/lidar/avoid_obstacle.py to avoid_obstacle.cpython-310.pyc
+running install_data
+creating /home/ubuntu/robot_ws/install/lidar/share/ament_index
+creating /home/ubuntu/robot_ws/install/lidar/share/ament_index/resource_index
+creating /home/ubuntu/robot_ws/install/lidar/share/ament_index/resource_index/packages
+copying resource/lidar -> /home/ubuntu/robot_ws/install/lidar/share/ament_index/resource_index/packages
+copying package.xml -> /home/ubuntu/robot_ws/install/lidar/share/lidar
+running install_egg_info
+Copying ../../build/lidar/lidar.egg-info to /home/ubuntu/robot_ws/install/lidar/lib/python3.10/site-packages/lidar-0.0.0-py3.10.egg-info
+running install_scripts
+Installing avoid_obstacle script to /home/ubuntu/robot_ws/install/lidar/lib/lidar
+writing list of installed files to '/home/ubuntu/robot_ws/build/lidar/install.log'

@@ -1,0 +1,40 @@
+[21.255s] Invoking command in '/home/ubuntu/robot_ws/src/imu': PYTHONPATH=/home/ubuntu/robot_ws/build/wit_ros2_imu/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/wit_ros2_imu/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/wit_ros2_imu build --build-base /home/ubuntu/robot_ws/build/wit_ros2_imu/build install --record /home/ubuntu/robot_ws/build/wit_ros2_imu/install.log --install-scripts $base/lib/wit_ros2_imu --single-version-externally-managed install_data
+[25.421s] /usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead
+[25.424s]   warnings.warn(
+[25.574s] running egg_info
+[25.579s] creating ../../build/wit_ros2_imu/wit_ros2_imu.egg-info
+[25.580s] writing ../../build/wit_ros2_imu/wit_ros2_imu.egg-info/PKG-INFO
+[25.583s] writing dependency_links to ../../build/wit_ros2_imu/wit_ros2_imu.egg-info/dependency_links.txt
+[25.584s] writing entry points to ../../build/wit_ros2_imu/wit_ros2_imu.egg-info/entry_points.txt
+[25.586s] writing requirements to ../../build/wit_ros2_imu/wit_ros2_imu.egg-info/requires.txt
+[25.586s] writing top-level names to ../../build/wit_ros2_imu/wit_ros2_imu.egg-info/top_level.txt
+[25.587s] writing manifest file '../../build/wit_ros2_imu/wit_ros2_imu.egg-info/SOURCES.txt'
+[25.593s] reading manifest file '../../build/wit_ros2_imu/wit_ros2_imu.egg-info/SOURCES.txt'
+[25.608s] writing manifest file '../../build/wit_ros2_imu/wit_ros2_imu.egg-info/SOURCES.txt'
+[25.612s] running build
+[25.614s] running build_py
+[25.619s] creating /home/ubuntu/robot_ws/build/wit_ros2_imu/build
+[25.627s] creating /home/ubuntu/robot_ws/build/wit_ros2_imu/build/lib
+[25.630s] creating /home/ubuntu/robot_ws/build/wit_ros2_imu/build/lib/wit_ros2_imu
+[25.633s] copying wit_ros2_imu/__init__.py -> /home/ubuntu/robot_ws/build/wit_ros2_imu/build/lib/wit_ros2_imu
+[25.639s] copying wit_ros2_imu/wit_ros2_imu.py -> /home/ubuntu/robot_ws/build/wit_ros2_imu/build/lib/wit_ros2_imu
+[25.644s] running install
+[25.645s] running install_lib
+[25.652s] creating /home/ubuntu/robot_ws/install/wit_ros2_imu/lib/python3.10/site-packages/wit_ros2_imu
+[25.656s] copying /home/ubuntu/robot_ws/build/wit_ros2_imu/build/lib/wit_ros2_imu/__init__.py -> /home/ubuntu/robot_ws/install/wit_ros2_imu/lib/python3.10/site-packages/wit_ros2_imu
+[25.658s] copying /home/ubuntu/robot_ws/build/wit_ros2_imu/build/lib/wit_ros2_imu/wit_ros2_imu.py -> /home/ubuntu/robot_ws/install/wit_ros2_imu/lib/python3.10/site-packages/wit_ros2_imu
+[25.661s] byte-compiling /home/ubuntu/robot_ws/install/wit_ros2_imu/lib/python3.10/site-packages/wit_ros2_imu/__init__.py to __init__.cpython-310.pyc
+[25.664s] byte-compiling /home/ubuntu/robot_ws/install/wit_ros2_imu/lib/python3.10/site-packages/wit_ros2_imu/wit_ros2_imu.py to wit_ros2_imu.cpython-310.pyc
+[25.684s] running install_data
+[25.695s] creating /home/ubuntu/robot_ws/install/wit_ros2_imu/share/ament_index
+[25.697s] creating /home/ubuntu/robot_ws/install/wit_ros2_imu/share/ament_index/resource_index
+[25.698s] creating /home/ubuntu/robot_ws/install/wit_ros2_imu/share/ament_index/resource_index/packages
+[25.704s] copying resource/wit_ros2_imu -> /home/ubuntu/robot_ws/install/wit_ros2_imu/share/ament_index/resource_index/packages
+[25.706s] copying package.xml -> /home/ubuntu/robot_ws/install/wit_ros2_imu/share/wit_ros2_imu
+[25.708s] copying launch/rviz_and_imu.launch.py -> /home/ubuntu/robot_ws/install/wit_ros2_imu/share/wit_ros2_imu
+[25.711s] running install_egg_info
+[25.729s] Copying ../../build/wit_ros2_imu/wit_ros2_imu.egg-info to /home/ubuntu/robot_ws/install/wit_ros2_imu/lib/python3.10/site-packages/wit_ros2_imu-0.0.0-py3.10.egg-info
+[25.745s] running install_scripts
+[26.010s] Installing wit_ros2_imu script to /home/ubuntu/robot_ws/install/wit_ros2_imu/lib/wit_ros2_imu
+[26.019s] writing list of installed files to '/home/ubuntu/robot_ws/build/wit_ros2_imu/install.log'
+[26.867s] Invoked command in '/home/ubuntu/robot_ws/src/imu' returned '0': PYTHONPATH=/home/ubuntu/robot_ws/build/wit_ros2_imu/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/wit_ros2_imu/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/wit_ros2_imu build --build-base /home/ubuntu/robot_ws/build/wit_ros2_imu/build install --record /home/ubuntu/robot_ws/build/wit_ros2_imu/install.log --install-scripts $base/lib/wit_ros2_imu --single-version-externally-managed install_data

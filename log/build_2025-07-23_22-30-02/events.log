@@ -1,0 +1,547 @@
+[0.000000] (-) TimerEvent: {}
+[0.003799] (gps) JobQueued: {'identifier': 'gps', 'dependencies': OrderedDict()}
+[0.005005] (gps_pkg) JobQueued: {'identifier': 'gps_pkg', 'dependencies': OrderedDict()}
+[0.005453] (imu_pkg) JobQueued: {'identifier': 'imu_pkg', 'dependencies': OrderedDict()}
+[0.006127] (motor_control) JobQueued: {'identifier': 'motor_control', 'dependencies': OrderedDict()}
+[0.006533] (motor_control_pkg) JobQueued: {'identifier': 'motor_control_pkg', 'dependencies': OrderedDict()}
+[0.006783] (wit_ros2_imu) JobQueued: {'identifier': 'wit_ros2_imu', 'dependencies': OrderedDict()}
+[0.007075] (gps) JobStarted: {'identifier': 'gps'}
+[0.092199] (gps_pkg) JobStarted: {'identifier': 'gps_pkg'}
+[0.097473] (-) TimerEvent: {}
+[0.156059] (imu_pkg) JobStarted: {'identifier': 'imu_pkg'}
+[0.197876] (-) TimerEvent: {}
+[0.232522] (motor_control) JobStarted: {'identifier': 'motor_control'}
+[0.298662] (-) TimerEvent: {}
+[0.403657] (-) TimerEvent: {}
+[0.504984] (-) TimerEvent: {}
+[0.606359] (-) TimerEvent: {}
+[0.707708] (-) TimerEvent: {}
+[0.808989] (-) TimerEvent: {}
+[0.910436] (-) TimerEvent: {}
+[1.011839] (-) TimerEvent: {}
+[1.113293] (-) TimerEvent: {}
+[1.214612] (-) TimerEvent: {}
+[1.315955] (-) TimerEvent: {}
+[1.417171] (-) TimerEvent: {}
+[1.518428] (-) TimerEvent: {}
+[1.619829] (-) TimerEvent: {}
+[1.721058] (-) TimerEvent: {}
+[1.822319] (-) TimerEvent: {}
+[1.923649] (-) TimerEvent: {}
+[2.024895] (-) TimerEvent: {}
+[2.126086] (-) TimerEvent: {}
+[2.227460] (-) TimerEvent: {}
+[2.328735] (-) TimerEvent: {}
+[2.430033] (-) TimerEvent: {}
+[2.531562] (-) TimerEvent: {}
+[2.633040] (-) TimerEvent: {}
+[2.734344] (-) TimerEvent: {}
+[2.835622] (-) TimerEvent: {}
+[2.936914] (-) TimerEvent: {}
+[3.038233] (-) TimerEvent: {}
+[3.139474] (-) TimerEvent: {}
+[3.240809] (-) TimerEvent: {}
+[3.342220] (-) TimerEvent: {}
+[3.444315] (-) TimerEvent: {}
+[3.545834] (-) TimerEvent: {}
+[3.647218] (-) TimerEvent: {}
+[3.748587] (-) TimerEvent: {}
+[3.849964] (-) TimerEvent: {}
+[3.951373] (-) TimerEvent: {}
+[4.052722] (-) TimerEvent: {}
+[4.154081] (-) TimerEvent: {}
+[4.255464] (-) TimerEvent: {}
+[4.356825] (-) TimerEvent: {}
+[4.458063] (-) TimerEvent: {}
+[4.559399] (-) TimerEvent: {}
+[4.660769] (-) TimerEvent: {}
+[4.761982] (-) TimerEvent: {}
+[4.863378] (-) TimerEvent: {}
+[4.964654] (-) TimerEvent: {}
+[5.065972] (-) TimerEvent: {}
+[5.167212] (-) TimerEvent: {}
+[5.268517] (-) TimerEvent: {}
+[5.369766] (-) TimerEvent: {}
+[5.471063] (-) TimerEvent: {}
+[5.572399] (-) TimerEvent: {}
+[5.673646] (-) TimerEvent: {}
+[5.774922] (-) TimerEvent: {}
+[5.876252] (-) TimerEvent: {}
+[5.977508] (-) TimerEvent: {}
+[6.078808] (-) TimerEvent: {}
+[6.180223] (-) TimerEvent: {}
+[6.281641] (-) TimerEvent: {}
+[6.382967] (-) TimerEvent: {}
+[6.484412] (-) TimerEvent: {}
+[6.585755] (-) TimerEvent: {}
+[6.687161] (-) TimerEvent: {}
+[6.788510] (-) TimerEvent: {}
+[6.889755] (-) TimerEvent: {}
+[6.991026] (-) TimerEvent: {}
+[7.092400] (-) TimerEvent: {}
+[7.193726] (-) TimerEvent: {}
+[7.295064] (-) TimerEvent: {}
+[7.396415] (-) TimerEvent: {}
+[7.497776] (-) TimerEvent: {}
+[7.599029] (-) TimerEvent: {}
+[7.700265] (-) TimerEvent: {}
+[7.801554] (-) TimerEvent: {}
+[7.902836] (-) TimerEvent: {}
+[8.004225] (-) TimerEvent: {}
+[8.105550] (-) TimerEvent: {}
+[8.206908] (-) TimerEvent: {}
+[8.308236] (-) TimerEvent: {}
+[8.409445] (-) TimerEvent: {}
+[8.510789] (-) TimerEvent: {}
+[8.612482] (-) TimerEvent: {}
+[8.714124] (-) TimerEvent: {}
+[8.815708] (-) TimerEvent: {}
+[8.917085] (-) TimerEvent: {}
+[9.018443] (-) TimerEvent: {}
+[9.119810] (-) TimerEvent: {}
+[9.221100] (-) TimerEvent: {}
+[9.322379] (-) TimerEvent: {}
+[9.423710] (-) TimerEvent: {}
+[9.525022] (-) TimerEvent: {}
+[9.626494] (-) TimerEvent: {}
+[9.728071] (-) TimerEvent: {}
+[9.829588] (-) TimerEvent: {}
+[9.930947] (-) TimerEvent: {}
+[10.032362] (-) TimerEvent: {}
+[10.133616] (-) TimerEvent: {}
+[10.234919] (-) TimerEvent: {}
+[10.336305] (-) TimerEvent: {}
+[10.437617] (-) TimerEvent: {}
+[10.539004] (-) TimerEvent: {}
+[10.640297] (-) TimerEvent: {}
+[10.741631] (-) TimerEvent: {}
+[10.842867] (-) TimerEvent: {}
+[10.944242] (-) TimerEvent: {}
+[11.045517] (-) TimerEvent: {}
+[11.146960] (-) TimerEvent: {}
+[11.248275] (-) TimerEvent: {}
+[11.349600] (-) TimerEvent: {}
+[11.450878] (-) TimerEvent: {}
+[11.552253] (-) TimerEvent: {}
+[11.653550] (-) TimerEvent: {}
+[11.754808] (-) TimerEvent: {}
+[11.856171] (-) TimerEvent: {}
+[11.957437] (-) TimerEvent: {}
+[12.058696] (-) TimerEvent: {}
+[12.160046] (-) TimerEvent: {}
+[12.261347] (-) TimerEvent: {}
+[12.362700] (-) TimerEvent: {}
+[12.464029] (-) TimerEvent: {}
+[12.565318] (-) TimerEvent: {}
+[12.666589] (-) TimerEvent: {}
+[12.768064] (-) TimerEvent: {}
+[12.869503] (-) TimerEvent: {}
+[12.971013] (-) TimerEvent: {}
+[13.072625] (-) TimerEvent: {}
+[13.174651] (-) TimerEvent: {}
+[13.276627] (-) TimerEvent: {}
+[13.378061] (-) TimerEvent: {}
+[13.479722] (-) TimerEvent: {}
+[13.581448] (-) TimerEvent: {}
+[13.683182] (-) TimerEvent: {}
+[13.784908] (-) TimerEvent: {}
+[13.886828] (-) TimerEvent: {}
+[13.988533] (-) TimerEvent: {}
+[14.090174] (-) TimerEvent: {}
+[14.191944] (-) TimerEvent: {}
+[14.293513] (-) TimerEvent: {}
+[14.396199] (-) TimerEvent: {}
+[14.498828] (-) TimerEvent: {}
+[14.601892] (-) TimerEvent: {}
+[14.705197] (-) TimerEvent: {}
+[14.808080] (-) TimerEvent: {}
+[14.911375] (-) TimerEvent: {}
+[15.014548] (-) TimerEvent: {}
+[15.118109] (-) TimerEvent: {}
+[15.221160] (-) TimerEvent: {}
+[15.323011] (-) TimerEvent: {}
+[15.424977] (-) TimerEvent: {}
+[15.526559] (-) TimerEvent: {}
+[15.628189] (-) TimerEvent: {}
+[15.729884] (-) TimerEvent: {}
+[15.831879] (-) TimerEvent: {}
+[15.933554] (-) TimerEvent: {}
+[16.035356] (-) TimerEvent: {}
+[16.136956] (-) TimerEvent: {}
+[16.239155] (-) TimerEvent: {}
+[16.341124] (-) TimerEvent: {}
+[16.443019] (-) TimerEvent: {}
+[16.545029] (-) TimerEvent: {}
+[16.646879] (-) TimerEvent: {}
+[16.748899] (-) TimerEvent: {}
+[16.850648] (-) TimerEvent: {}
+[16.952515] (-) TimerEvent: {}
+[17.054404] (-) TimerEvent: {}
+[17.156396] (-) TimerEvent: {}
+[17.258194] (-) TimerEvent: {}
+[17.359940] (-) TimerEvent: {}
+[17.461722] (-) TimerEvent: {}
+[17.563546] (-) TimerEvent: {}
+[17.665225] (-) TimerEvent: {}
+[17.766627] (-) TimerEvent: {}
+[17.868333] (-) TimerEvent: {}
+[17.970111] (-) TimerEvent: {}
+[18.071818] (-) TimerEvent: {}
+[18.173725] (-) TimerEvent: {}
+[18.275973] (-) TimerEvent: {}
+[18.378492] (-) TimerEvent: {}
+[18.481123] (-) TimerEvent: {}
+[18.583652] (-) TimerEvent: {}
+[18.686086] (-) TimerEvent: {}
+[18.776567] (gps) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/gps', 'build', '--build-base', '/home/ubuntu/robot_ws/build/gps/build', 'install', '--record', '/home/ubuntu/robot_ws/build/gps/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/ubuntu/robot_ws/src/gps', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ubuntu', 'SSH_CLIENT': '172.20.10.2 51862 22', 'LC_TIME': 'ko_KR.UTF-8', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/ubuntu', 'OLDPWD': '/home/ubuntu', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'ko_KR.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/ubuntu/robot_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'ubuntu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '16', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/ubuntu/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'ko_KR.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'ko_KR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'ROS_DOMAIN_ID': '111', 'AMENT_PREFIX_PATH': '/home/ubuntu/robot_ws/install/wit_ros2_imu:/home/ubuntu/robot_ws/install/motor_control_pkg:/home/ubuntu/robot_ws/install/motor_control:/home/ubuntu/robot_ws/install/imu_pkg:/home/ubuntu/robot_ws/install/gps_pkg:/home/ubuntu/robot_ws/install/gps:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'ko_KR.UTF-8', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ko_KR.UTF-8', 'LC_IDENTIFICATION': 'ko_KR.UTF-8', 'PWD': '/home/ubuntu/robot_ws/build/gps', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '172.20.10.2 51862 172.20.10.7 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/ubuntu/robot_ws/build/gps/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/gps/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/wit_ros2_imu/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/motor_control_pkg/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/imu_pkg/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/gps_pkg/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/gps/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'ko_KR.UTF-8', 'LC_PAPER': 'ko_KR.UTF-8', 'COLCON': '1'}, 'shell': False}
+[18.788200] (-) TimerEvent: {}
+[18.829159] (gps_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/gps_pkg', 'build', '--build-base', '/home/ubuntu/robot_ws/build/gps_pkg/build', 'install', '--record', '/home/ubuntu/robot_ws/build/gps_pkg/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/ubuntu/robot_ws/src/gps_pkg', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ubuntu', 'SSH_CLIENT': '172.20.10.2 51862 22', 'LC_TIME': 'ko_KR.UTF-8', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/ubuntu', 'OLDPWD': '/home/ubuntu', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'ko_KR.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/ubuntu/robot_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'ubuntu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '16', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/ubuntu/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'ko_KR.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'ko_KR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'ROS_DOMAIN_ID': '111', 'AMENT_PREFIX_PATH': '/home/ubuntu/robot_ws/install/wit_ros2_imu:/home/ubuntu/robot_ws/install/motor_control_pkg:/home/ubuntu/robot_ws/install/motor_control:/home/ubuntu/robot_ws/install/imu_pkg:/home/ubuntu/robot_ws/install/gps_pkg:/home/ubuntu/robot_ws/install/gps:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'ko_KR.UTF-8', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ko_KR.UTF-8', 'LC_IDENTIFICATION': 'ko_KR.UTF-8', 'PWD': '/home/ubuntu/robot_ws/build/gps_pkg', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '172.20.10.2 51862 172.20.10.7 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/ubuntu/robot_ws/build/gps_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/gps_pkg/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/wit_ros2_imu/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/motor_control_pkg/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/imu_pkg/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/gps_pkg/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/gps/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'ko_KR.UTF-8', 'LC_PAPER': 'ko_KR.UTF-8', 'COLCON': '1'}, 'shell': False}
+[18.859889] (motor_control) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/motor_control', 'build', '--build-base', '/home/ubuntu/robot_ws/build/motor_control/build', 'install', '--record', '/home/ubuntu/robot_ws/build/motor_control/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/ubuntu/robot_ws/src/motor_control', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ubuntu', 'SSH_CLIENT': '172.20.10.2 51862 22', 'LC_TIME': 'ko_KR.UTF-8', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/ubuntu', 'OLDPWD': '/home/ubuntu', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'ko_KR.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/ubuntu/robot_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'ubuntu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '16', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/ubuntu/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'ko_KR.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'ko_KR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'ROS_DOMAIN_ID': '111', 'AMENT_PREFIX_PATH': '/home/ubuntu/robot_ws/install/wit_ros2_imu:/home/ubuntu/robot_ws/install/motor_control_pkg:/home/ubuntu/robot_ws/install/motor_control:/home/ubuntu/robot_ws/install/imu_pkg:/home/ubuntu/robot_ws/install/gps_pkg:/home/ubuntu/robot_ws/install/gps:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'ko_KR.UTF-8', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ko_KR.UTF-8', 'LC_IDENTIFICATION': 'ko_KR.UTF-8', 'PWD': '/home/ubuntu/robot_ws/build/motor_control', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '172.20.10.2 51862 172.20.10.7 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/ubuntu/robot_ws/build/motor_control/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/wit_ros2_imu/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/motor_control_pkg/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/imu_pkg/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/gps_pkg/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/gps/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'ko_KR.UTF-8', 'LC_PAPER': 'ko_KR.UTF-8', 'COLCON': '1'}, 'shell': False}
+[18.888834] (-) TimerEvent: {}
+[18.933863] (imu_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/imu_pkg', 'build', '--build-base', '/home/ubuntu/robot_ws/build/imu_pkg/build', 'install', '--record', '/home/ubuntu/robot_ws/build/imu_pkg/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/ubuntu/robot_ws/src/imu_pkg', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ubuntu', 'SSH_CLIENT': '172.20.10.2 51862 22', 'LC_TIME': 'ko_KR.UTF-8', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/ubuntu', 'OLDPWD': '/home/ubuntu', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'ko_KR.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/ubuntu/robot_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'ubuntu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '16', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/ubuntu/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'ko_KR.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'ko_KR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'ROS_DOMAIN_ID': '111', 'AMENT_PREFIX_PATH': '/home/ubuntu/robot_ws/install/wit_ros2_imu:/home/ubuntu/robot_ws/install/motor_control_pkg:/home/ubuntu/robot_ws/install/motor_control:/home/ubuntu/robot_ws/install/imu_pkg:/home/ubuntu/robot_ws/install/gps_pkg:/home/ubuntu/robot_ws/install/gps:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'ko_KR.UTF-8', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ko_KR.UTF-8', 'LC_IDENTIFICATION': 'ko_KR.UTF-8', 'PWD': '/home/ubuntu/robot_ws/build/imu_pkg', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '172.20.10.2 51862 172.20.10.7 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/ubuntu/robot_ws/build/imu_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/imu_pkg/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/wit_ros2_imu/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/motor_control_pkg/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/imu_pkg/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/gps_pkg/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/gps/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'ko_KR.UTF-8', 'LC_PAPER': 'ko_KR.UTF-8', 'COLCON': '1'}, 'shell': False}
+[18.989260] (-) TimerEvent: {}
+[19.092239] (-) TimerEvent: {}
+[19.195082] (-) TimerEvent: {}
+[19.297886] (-) TimerEvent: {}
+[19.400705] (-) TimerEvent: {}
+[19.503554] (-) TimerEvent: {}
+[19.606255] (-) TimerEvent: {}
+[19.708925] (-) TimerEvent: {}
+[19.811889] (-) TimerEvent: {}
+[19.913379] (-) TimerEvent: {}
+[20.016078] (-) TimerEvent: {}
+[20.118915] (-) TimerEvent: {}
+[20.221379] (-) TimerEvent: {}
+[20.324324] (-) TimerEvent: {}
+[20.427180] (-) TimerEvent: {}
+[20.530158] (-) TimerEvent: {}
+[20.632896] (-) TimerEvent: {}
+[20.735525] (-) TimerEvent: {}
+[20.838517] (-) TimerEvent: {}
+[20.942077] (-) TimerEvent: {}
+[21.045896] (-) TimerEvent: {}
+[21.149474] (-) TimerEvent: {}
+[21.252341] (-) TimerEvent: {}
+[21.355086] (-) TimerEvent: {}
+[21.457918] (-) TimerEvent: {}
+[21.560715] (-) TimerEvent: {}
+[21.664060] (-) TimerEvent: {}
+[21.765813] (-) TimerEvent: {}
+[21.867520] (-) TimerEvent: {}
+[21.969110] (-) TimerEvent: {}
+[22.079870] (-) TimerEvent: {}
+[22.182304] (-) TimerEvent: {}
+[22.284675] (-) TimerEvent: {}
+[22.386447] (-) TimerEvent: {}
+[22.488178] (-) TimerEvent: {}
+[22.591572] (-) TimerEvent: {}
+[22.694311] (-) TimerEvent: {}
+[22.796005] (-) TimerEvent: {}
+[22.895810] (gps) StdoutLine: {'line': b'running egg_info\n'}
+[22.897929] (-) TimerEvent: {}
+[22.905069] (gps) StdoutLine: {'line': b'writing ../../build/gps/gps.egg-info/PKG-INFO\n'}
+[22.908959] (gps) StdoutLine: {'line': b'writing dependency_links to ../../build/gps/gps.egg-info/dependency_links.txt\n'}
+[22.912216] (gps) StdoutLine: {'line': b'writing entry points to ../../build/gps/gps.egg-info/entry_points.txt\n'}
+[22.914955] (gps) StdoutLine: {'line': b'writing requirements to ../../build/gps/gps.egg-info/requires.txt\n'}
+[22.917458] (gps) StdoutLine: {'line': b'writing top-level names to ../../build/gps/gps.egg-info/top_level.txt\n'}
+[22.926183] (gps_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[22.935233] (gps_pkg) StdoutLine: {'line': b'writing ../../build/gps_pkg/gps_pkg.egg-info/PKG-INFO\n'}
+[22.938102] (gps_pkg) StdoutLine: {'line': b'writing dependency_links to ../../build/gps_pkg/gps_pkg.egg-info/dependency_links.txt\n'}
+[22.940120] (gps) StdoutLine: {'line': b"reading manifest file '../../build/gps/gps.egg-info/SOURCES.txt'\n"}
+[22.942428] (gps_pkg) StdoutLine: {'line': b'writing entry points to ../../build/gps_pkg/gps_pkg.egg-info/entry_points.txt\n'}
+[22.945417] (gps_pkg) StdoutLine: {'line': b'writing requirements to ../../build/gps_pkg/gps_pkg.egg-info/requires.txt\n'}
+[22.948744] (gps_pkg) StdoutLine: {'line': b'writing top-level names to ../../build/gps_pkg/gps_pkg.egg-info/top_level.txt\n'}
+[22.953046] (gps) StdoutLine: {'line': b"writing manifest file '../../build/gps/gps.egg-info/SOURCES.txt'\n"}
+[22.955751] (gps) StdoutLine: {'line': b'running build\n'}
+[22.957096] (gps) StdoutLine: {'line': b'running build_py\n'}
+[22.960211] (gps) StdoutLine: {'line': b'running install\n'}
+[22.963738] (gps) StdoutLine: {'line': b'running install_lib\n'}
+[22.970752] (gps_pkg) StdoutLine: {'line': b"reading manifest file '../../build/gps_pkg/gps_pkg.egg-info/SOURCES.txt'\n"}
+[22.981961] (gps_pkg) StdoutLine: {'line': b"writing manifest file '../../build/gps_pkg/gps_pkg.egg-info/SOURCES.txt'\n"}
+[22.984752] (gps_pkg) StdoutLine: {'line': b'running build\n'}
+[22.986474] (gps_pkg) StdoutLine: {'line': b'running build_py\n'}
+[22.989359] (gps_pkg) StdoutLine: {'line': b'running install\n'}
+[22.992824] (gps_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[22.994879] (gps) StdoutLine: {'line': b'running install_data\n'}
+[22.997135] (gps) StdoutLine: {'line': b'running install_egg_info\n'}
+[22.998652] (-) TimerEvent: {}
+[23.017706] (gps) StdoutLine: {'line': b"removing '/home/ubuntu/robot_ws/install/gps/lib/python3.10/site-packages/gps-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[23.022790] (gps) StdoutLine: {'line': b'Copying ../../build/gps/gps.egg-info to /home/ubuntu/robot_ws/install/gps/lib/python3.10/site-packages/gps-0.0.0-py3.10.egg-info\n'}
+[23.025054] (gps_pkg) StdoutLine: {'line': b'running install_data\n'}
+[23.027051] (gps_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[23.038861] (gps) StdoutLine: {'line': b'running install_scripts\n'}
+[23.047097] (gps_pkg) StdoutLine: {'line': b"removing '/home/ubuntu/robot_ws/install/gps_pkg/lib/python3.10/site-packages/gps_pkg-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[23.052306] (gps_pkg) StdoutLine: {'line': b'Copying ../../build/gps_pkg/gps_pkg.egg-info to /home/ubuntu/robot_ws/install/gps_pkg/lib/python3.10/site-packages/gps_pkg-0.0.0-py3.10.egg-info\n'}
+[23.069918] (gps_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[23.076819] (motor_control) StdoutLine: {'line': b'running egg_info\n'}
+[23.088281] (motor_control) StdoutLine: {'line': b'writing ../../build/motor_control/motor_control.egg-info/PKG-INFO\n'}
+[23.093774] (motor_control) StdoutLine: {'line': b'writing dependency_links to ../../build/motor_control/motor_control.egg-info/dependency_links.txt\n'}
+[23.099102] (motor_control) StdoutLine: {'line': b'writing entry points to ../../build/motor_control/motor_control.egg-info/entry_points.txt\n'}
+[23.100510] (-) TimerEvent: {}
+[23.104798] (motor_control) StdoutLine: {'line': b'writing requirements to ../../build/motor_control/motor_control.egg-info/requires.txt\n'}
+[23.106477] (motor_control) StdoutLine: {'line': b'writing top-level names to ../../build/motor_control/motor_control.egg-info/top_level.txt\n'}
+[23.126137] (motor_control) StdoutLine: {'line': b"reading manifest file '../../build/motor_control/motor_control.egg-info/SOURCES.txt'\n"}
+[23.138384] (motor_control) StdoutLine: {'line': b"writing manifest file '../../build/motor_control/motor_control.egg-info/SOURCES.txt'\n"}
+[23.140763] (motor_control) StdoutLine: {'line': b'running build\n'}
+[23.142309] (motor_control) StdoutLine: {'line': b'running build_py\n'}
+[23.147994] (motor_control) StdoutLine: {'line': b'running install\n'}
+[23.151676] (motor_control) StdoutLine: {'line': b'running install_lib\n'}
+[23.187163] (motor_control) StdoutLine: {'line': b'running install_data\n'}
+[23.189585] (motor_control) StdoutLine: {'line': b'running install_egg_info\n'}
+[23.200953] (-) TimerEvent: {}
+[23.206429] (imu_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[23.210241] (motor_control) StdoutLine: {'line': b"removing '/home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages/motor_control-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[23.214966] (imu_pkg) StdoutLine: {'line': b'writing ../../build/imu_pkg/imu_pkg.egg-info/PKG-INFO\n'}
+[23.217044] (motor_control) StdoutLine: {'line': b'Copying ../../build/motor_control/motor_control.egg-info to /home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages/motor_control-0.0.0-py3.10.egg-info\n'}
+[23.219032] (imu_pkg) StdoutLine: {'line': b'writing dependency_links to ../../build/imu_pkg/imu_pkg.egg-info/dependency_links.txt\n'}
+[23.220972] (imu_pkg) StdoutLine: {'line': b'writing entry points to ../../build/imu_pkg/imu_pkg.egg-info/entry_points.txt\n'}
+[23.223083] (imu_pkg) StdoutLine: {'line': b'writing requirements to ../../build/imu_pkg/imu_pkg.egg-info/requires.txt\n'}
+[23.225614] (imu_pkg) StdoutLine: {'line': b'writing top-level names to ../../build/imu_pkg/imu_pkg.egg-info/top_level.txt\n'}
+[23.234844] (motor_control) StdoutLine: {'line': b'running install_scripts\n'}
+[23.247676] (imu_pkg) StdoutLine: {'line': b"reading manifest file '../../build/imu_pkg/imu_pkg.egg-info/SOURCES.txt'\n"}
+[23.258849] (imu_pkg) StdoutLine: {'line': b"writing manifest file '../../build/imu_pkg/imu_pkg.egg-info/SOURCES.txt'\n"}
+[23.261584] (imu_pkg) StdoutLine: {'line': b'running build\n'}
+[23.263040] (imu_pkg) StdoutLine: {'line': b'running build_py\n'}
+[23.267364] (imu_pkg) StdoutLine: {'line': b'running install\n'}
+[23.270830] (imu_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[23.298067] (gps) StdoutLine: {'line': b'Installing better_gps script to /home/ubuntu/robot_ws/install/gps/lib/gps\n'}
+[23.301015] (gps) StdoutLine: {'line': b'Installing pub_gps script to /home/ubuntu/robot_ws/install/gps/lib/gps\n'}
+[23.302383] (-) TimerEvent: {}
+[23.305578] (imu_pkg) StdoutLine: {'line': b'running install_data\n'}
+[23.308018] (imu_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[23.309947] (gps) StdoutLine: {'line': b"writing list of installed files to '/home/ubuntu/robot_ws/build/gps/install.log'\n"}
+[23.328819] (imu_pkg) StdoutLine: {'line': b"removing '/home/ubuntu/robot_ws/install/imu_pkg/lib/python3.10/site-packages/imu_pkg-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[23.336002] (imu_pkg) StdoutLine: {'line': b'Copying ../../build/imu_pkg/imu_pkg.egg-info to /home/ubuntu/robot_ws/install/imu_pkg/lib/python3.10/site-packages/imu_pkg-0.0.0-py3.10.egg-info\n'}
+[23.357966] (imu_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[23.402958] (-) TimerEvent: {}
+[23.407525] (gps_pkg) StdoutLine: {'line': b'Installing fake_gps_publisher script to /home/ubuntu/robot_ws/install/gps_pkg/lib/gps_pkg\n'}
+[23.410767] (gps_pkg) StdoutLine: {'line': b'Installing gps_publisher script to /home/ubuntu/robot_ws/install/gps_pkg/lib/gps_pkg\n'}
+[23.418878] (gps_pkg) StdoutLine: {'line': b"writing list of installed files to '/home/ubuntu/robot_ws/build/gps_pkg/install.log'\n"}
+[23.503580] (-) TimerEvent: {}
+[23.519569] (motor_control) StdoutLine: {'line': b'Installing motor_control_gps script to /home/ubuntu/robot_ws/install/motor_control/lib/motor_control\n'}
+[23.526614] (motor_control) StdoutLine: {'line': b'Installing motor_control_imu script to /home/ubuntu/robot_ws/install/motor_control/lib/motor_control\n'}
+[23.532825] (motor_control) StdoutLine: {'line': b'Installing stm_com script to /home/ubuntu/robot_ws/install/motor_control/lib/motor_control\n'}
+[23.538640] (motor_control) StdoutLine: {'line': b'Installing stm_com_long script to /home/ubuntu/robot_ws/install/motor_control/lib/motor_control\n'}
+[23.544959] (motor_control) StdoutLine: {'line': b'Installing uart script to /home/ubuntu/robot_ws/install/motor_control/lib/motor_control\n'}
+[23.554433] (motor_control) StdoutLine: {'line': b"writing list of installed files to '/home/ubuntu/robot_ws/build/motor_control/install.log'\n"}
+[23.604060] (-) TimerEvent: {}
+[23.653879] (imu_pkg) StdoutLine: {'line': b'Installing pose_imu script to /home/ubuntu/robot_ws/install/imu_pkg/lib/imu_pkg\n'}
+[23.659620] (imu_pkg) StdoutLine: {'line': b'Installing raw_imu script to /home/ubuntu/robot_ws/install/imu_pkg/lib/imu_pkg\n'}
+[23.663022] (imu_pkg) StdoutLine: {'line': b'Installing wit_imu script to /home/ubuntu/robot_ws/install/imu_pkg/lib/imu_pkg\n'}
+[23.669861] (imu_pkg) StdoutLine: {'line': b"writing list of installed files to '/home/ubuntu/robot_ws/build/imu_pkg/install.log'\n"}
+[23.704603] (-) TimerEvent: {}
+[23.746741] (gps) CommandEnded: {'returncode': 0}
+[23.805020] (-) TimerEvent: {}
+[23.909172] (-) TimerEvent: {}
+[23.936290] (gps) JobEnded: {'identifier': 'gps', 'rc': 0}
+[23.943487] (motor_control_pkg) JobStarted: {'identifier': 'motor_control_pkg'}
+[24.009505] (-) TimerEvent: {}
+[24.033051] (gps_pkg) CommandEnded: {'returncode': 0}
+[24.103061] (gps_pkg) JobEnded: {'identifier': 'gps_pkg', 'rc': 0}
+[24.116400] (-) TimerEvent: {}
+[24.118707] (wit_ros2_imu) JobStarted: {'identifier': 'wit_ros2_imu'}
+[24.176372] (motor_control) CommandEnded: {'returncode': 0}
+[24.217289] (-) TimerEvent: {}
+[24.242465] (motor_control) JobEnded: {'identifier': 'motor_control', 'rc': 0}
+[24.256046] (imu_pkg) CommandEnded: {'returncode': 0}
+[24.317629] (-) TimerEvent: {}
+[24.323871] (imu_pkg) JobEnded: {'identifier': 'imu_pkg', 'rc': 0}
+[24.417910] (-) TimerEvent: {}
+[24.519085] (-) TimerEvent: {}
+[24.620374] (-) TimerEvent: {}
+[24.721605] (-) TimerEvent: {}
+[24.822783] (-) TimerEvent: {}
+[24.924145] (-) TimerEvent: {}
+[25.025423] (-) TimerEvent: {}
+[25.126714] (-) TimerEvent: {}
+[25.228038] (-) TimerEvent: {}
+[25.329494] (-) TimerEvent: {}
+[25.430737] (-) TimerEvent: {}
+[25.532083] (-) TimerEvent: {}
+[25.633284] (-) TimerEvent: {}
+[25.734469] (-) TimerEvent: {}
+[25.835706] (-) TimerEvent: {}
+[25.936890] (-) TimerEvent: {}
+[26.038049] (-) TimerEvent: {}
+[26.139198] (-) TimerEvent: {}
+[26.240444] (-) TimerEvent: {}
+[26.341628] (-) TimerEvent: {}
+[26.442825] (-) TimerEvent: {}
+[26.544209] (-) TimerEvent: {}
+[26.645400] (-) TimerEvent: {}
+[26.746699] (-) TimerEvent: {}
+[26.848004] (-) TimerEvent: {}
+[26.949288] (-) TimerEvent: {}
+[27.050567] (-) TimerEvent: {}
+[27.151822] (-) TimerEvent: {}
+[27.253140] (-) TimerEvent: {}
+[27.354714] (-) TimerEvent: {}
+[27.456187] (-) TimerEvent: {}
+[27.557970] (-) TimerEvent: {}
+[27.659207] (-) TimerEvent: {}
+[27.760515] (-) TimerEvent: {}
+[27.861759] (-) TimerEvent: {}
+[27.963102] (-) TimerEvent: {}
+[28.064533] (-) TimerEvent: {}
+[28.165752] (-) TimerEvent: {}
+[28.267044] (-) TimerEvent: {}
+[28.368312] (-) TimerEvent: {}
+[28.469492] (-) TimerEvent: {}
+[28.570595] (-) TimerEvent: {}
+[28.671855] (-) TimerEvent: {}
+[28.773051] (-) TimerEvent: {}
+[28.874304] (-) TimerEvent: {}
+[28.975617] (-) TimerEvent: {}
+[29.076801] (-) TimerEvent: {}
+[29.177994] (-) TimerEvent: {}
+[29.279124] (-) TimerEvent: {}
+[29.380361] (-) TimerEvent: {}
+[29.481549] (-) TimerEvent: {}
+[29.582769] (-) TimerEvent: {}
+[29.684039] (-) TimerEvent: {}
+[29.785247] (-) TimerEvent: {}
+[29.886450] (-) TimerEvent: {}
+[29.987805] (-) TimerEvent: {}
+[30.088978] (-) TimerEvent: {}
+[30.190191] (-) TimerEvent: {}
+[30.291481] (-) TimerEvent: {}
+[30.392991] (-) TimerEvent: {}
+[30.494462] (-) TimerEvent: {}
+[30.601409] (-) TimerEvent: {}
+[30.703467] (-) TimerEvent: {}
+[30.804821] (-) TimerEvent: {}
+[30.906107] (-) TimerEvent: {}
+[31.007510] (-) TimerEvent: {}
+[31.108959] (-) TimerEvent: {}
+[31.210270] (-) TimerEvent: {}
+[31.311544] (-) TimerEvent: {}
+[31.412863] (-) TimerEvent: {}
+[31.514192] (-) TimerEvent: {}
+[31.615528] (-) TimerEvent: {}
+[31.716838] (-) TimerEvent: {}
+[31.818153] (-) TimerEvent: {}
+[31.919507] (-) TimerEvent: {}
+[32.020891] (-) TimerEvent: {}
+[32.122213] (-) TimerEvent: {}
+[32.223569] (-) TimerEvent: {}
+[32.324977] (-) TimerEvent: {}
+[32.426339] (-) TimerEvent: {}
+[32.527722] (-) TimerEvent: {}
+[32.628990] (-) TimerEvent: {}
+[32.730431] (-) TimerEvent: {}
+[32.831870] (-) TimerEvent: {}
+[32.933216] (-) TimerEvent: {}
+[33.034531] (-) TimerEvent: {}
+[33.135895] (-) TimerEvent: {}
+[33.237287] (-) TimerEvent: {}
+[33.338745] (-) TimerEvent: {}
+[33.440308] (-) TimerEvent: {}
+[33.541661] (-) TimerEvent: {}
+[33.642893] (-) TimerEvent: {}
+[33.744250] (-) TimerEvent: {}
+[33.845615] (-) TimerEvent: {}
+[33.947026] (-) TimerEvent: {}
+[34.048485] (-) TimerEvent: {}
+[34.149827] (-) TimerEvent: {}
+[34.251219] (-) TimerEvent: {}
+[34.352609] (-) TimerEvent: {}
+[34.453830] (-) TimerEvent: {}
+[34.555093] (-) TimerEvent: {}
+[34.656628] (-) TimerEvent: {}
+[34.757989] (-) TimerEvent: {}
+[34.859451] (-) TimerEvent: {}
+[34.961073] (-) TimerEvent: {}
+[35.062787] (-) TimerEvent: {}
+[35.164518] (-) TimerEvent: {}
+[35.189257] (motor_control_pkg) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/motor_control_pkg', 'build', '--build-base', '/home/ubuntu/robot_ws/build/motor_control_pkg/build', 'install', '--record', '/home/ubuntu/robot_ws/build/motor_control_pkg/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/ubuntu/robot_ws/src/motor_control_pkg', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ubuntu', 'SSH_CLIENT': '172.20.10.2 51862 22', 'LC_TIME': 'ko_KR.UTF-8', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/ubuntu', 'OLDPWD': '/home/ubuntu', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'ko_KR.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/ubuntu/robot_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'ubuntu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '16', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/ubuntu/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'ko_KR.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'ko_KR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'ROS_DOMAIN_ID': '111', 'AMENT_PREFIX_PATH': '/home/ubuntu/robot_ws/install/wit_ros2_imu:/home/ubuntu/robot_ws/install/motor_control_pkg:/home/ubuntu/robot_ws/install/motor_control:/home/ubuntu/robot_ws/install/imu_pkg:/home/ubuntu/robot_ws/install/gps_pkg:/home/ubuntu/robot_ws/install/gps:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'ko_KR.UTF-8', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ko_KR.UTF-8', 'LC_IDENTIFICATION': 'ko_KR.UTF-8', 'PWD': '/home/ubuntu/robot_ws/build/motor_control_pkg', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '172.20.10.2 51862 172.20.10.7 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/ubuntu/robot_ws/build/motor_control_pkg/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/motor_control_pkg/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/wit_ros2_imu/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/motor_control_pkg/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/imu_pkg/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/gps_pkg/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/gps/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'ko_KR.UTF-8', 'LC_PAPER': 'ko_KR.UTF-8', 'COLCON': '1'}, 'shell': False}
+[35.226392] (wit_ros2_imu) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/wit_ros2_imu', 'build', '--build-base', '/home/ubuntu/robot_ws/build/wit_ros2_imu/build', 'install', '--record', '/home/ubuntu/robot_ws/build/wit_ros2_imu/install.log', '--install-scripts', '$base/lib/wit_ros2_imu', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/ubuntu/robot_ws/src/imu', 'env': {'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'ubuntu', 'SSH_CLIENT': '172.20.10.2 51862 22', 'LC_TIME': 'ko_KR.UTF-8', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/aarch64-linux-gnu:/opt/ros/humble/lib', 'MOTD_SHOWN': 'pam', 'HOME': '/home/ubuntu', 'OLDPWD': '/home/ubuntu', 'SSH_TTY': '/dev/pts/0', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'ko_KR.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/ubuntu/robot_ws/install', 'ROS_DISTRO': 'humble', 'LOGNAME': 'ubuntu', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '16', 'ROS_LOCALHOST_ONLY': '0', 'PATH': '/home/ubuntu/.local/bin:/opt/ros/humble/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'ko_KR.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'ko_KR.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:', 'ROS_DOMAIN_ID': '111', 'AMENT_PREFIX_PATH': '/home/ubuntu/robot_ws/install/wit_ros2_imu:/home/ubuntu/robot_ws/install/motor_control_pkg:/home/ubuntu/robot_ws/install/motor_control:/home/ubuntu/robot_ws/install/imu_pkg:/home/ubuntu/robot_ws/install/gps_pkg:/home/ubuntu/robot_ws/install/gps:/opt/ros/humble', 'SHELL': '/bin/bash', 'LC_NAME': 'ko_KR.UTF-8', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'ko_KR.UTF-8', 'LC_IDENTIFICATION': 'ko_KR.UTF-8', 'PWD': '/home/ubuntu/robot_ws/build/wit_ros2_imu', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '172.20.10.2 51862 172.20.10.7 22', 'XDG_DATA_DIRS': '/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/ubuntu/robot_ws/build/wit_ros2_imu/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/ubuntu/robot_ws/install/wit_ros2_imu/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/wit_ros2_imu/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/motor_control_pkg/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/motor_control/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/imu_pkg/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/gps_pkg/lib/python3.10/site-packages:/home/ubuntu/robot_ws/install/gps/lib/python3.10/site-packages:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages', 'LC_NUMERIC': 'ko_KR.UTF-8', 'LC_PAPER': 'ko_KR.UTF-8', 'COLCON': '1'}, 'shell': False}
+[35.264797] (-) TimerEvent: {}
+[35.367432] (-) TimerEvent: {}
+[35.469834] (-) TimerEvent: {}
+[35.571625] (-) TimerEvent: {}
+[35.673145] (-) TimerEvent: {}
+[35.774479] (-) TimerEvent: {}
+[35.875983] (-) TimerEvent: {}
+[35.977540] (-) TimerEvent: {}
+[36.078891] (-) TimerEvent: {}
+[36.180280] (-) TimerEvent: {}
+[36.281616] (-) TimerEvent: {}
+[36.382843] (-) TimerEvent: {}
+[36.484353] (-) TimerEvent: {}
+[36.585626] (-) TimerEvent: {}
+[36.686906] (-) TimerEvent: {}
+[36.788363] (-) TimerEvent: {}
+[36.889726] (-) TimerEvent: {}
+[36.991215] (-) TimerEvent: {}
+[37.092648] (-) TimerEvent: {}
+[37.193886] (-) TimerEvent: {}
+[37.295139] (-) TimerEvent: {}
+[37.396489] (-) TimerEvent: {}
+[37.497785] (-) TimerEvent: {}
+[37.599139] (-) TimerEvent: {}
+[37.700668] (-) TimerEvent: {}
+[37.802056] (-) TimerEvent: {}
+[37.903496] (-) TimerEvent: {}
+[38.004846] (-) TimerEvent: {}
+[38.106222] (-) TimerEvent: {}
+[38.207603] (-) TimerEvent: {}
+[38.308948] (-) TimerEvent: {}
+[38.410533] (-) TimerEvent: {}
+[38.428707] (wit_ros2_imu) StderrLine: {'line': b"/usr/lib/python3/dist-packages/setuptools/dist.py:723: UserWarning: Usage of dash-separated 'script-dir' will not be supported in future versions. Please use the underscore name 'script_dir' instead\n"}
+[38.430265] (wit_ros2_imu) StderrLine: {'line': b'  warnings.warn(\n'}
+[38.498268] (motor_control_pkg) StdoutLine: {'line': b'running egg_info\n'}
+[38.505404] (motor_control_pkg) StdoutLine: {'line': b'writing ../../build/motor_control_pkg/motor_control_pkg.egg-info/PKG-INFO\n'}
+[38.508022] (motor_control_pkg) StdoutLine: {'line': b'writing dependency_links to ../../build/motor_control_pkg/motor_control_pkg.egg-info/dependency_links.txt\n'}
+[38.510483] (motor_control_pkg) StdoutLine: {'line': b'writing entry points to ../../build/motor_control_pkg/motor_control_pkg.egg-info/entry_points.txt\n'}
+[38.511788] (-) TimerEvent: {}
+[38.514210] (motor_control_pkg) StdoutLine: {'line': b'writing requirements to ../../build/motor_control_pkg/motor_control_pkg.egg-info/requires.txt\n'}
+[38.515881] (motor_control_pkg) StdoutLine: {'line': b'writing top-level names to ../../build/motor_control_pkg/motor_control_pkg.egg-info/top_level.txt\n'}
+[38.520765] (wit_ros2_imu) StdoutLine: {'line': b'running egg_info\n'}
+[38.527537] (wit_ros2_imu) StdoutLine: {'line': b'writing ../../build/wit_ros2_imu/wit_ros2_imu.egg-info/PKG-INFO\n'}
+[38.529985] (wit_ros2_imu) StdoutLine: {'line': b'writing dependency_links to ../../build/wit_ros2_imu/wit_ros2_imu.egg-info/dependency_links.txt\n'}
+[38.532487] (wit_ros2_imu) StdoutLine: {'line': b'writing entry points to ../../build/wit_ros2_imu/wit_ros2_imu.egg-info/entry_points.txt\n'}
+[38.534484] (wit_ros2_imu) StdoutLine: {'line': b'writing requirements to ../../build/wit_ros2_imu/wit_ros2_imu.egg-info/requires.txt\n'}
+[38.536869] (motor_control_pkg) StdoutLine: {'line': b"reading manifest file '../../build/motor_control_pkg/motor_control_pkg.egg-info/SOURCES.txt'\n"}
+[38.537968] (wit_ros2_imu) StdoutLine: {'line': b'writing top-level names to ../../build/wit_ros2_imu/wit_ros2_imu.egg-info/top_level.txt\n'}
+[38.546031] (motor_control_pkg) StdoutLine: {'line': b"writing manifest file '../../build/motor_control_pkg/motor_control_pkg.egg-info/SOURCES.txt'\n"}
+[38.547687] (motor_control_pkg) StdoutLine: {'line': b'running build\n'}
+[38.548879] (motor_control_pkg) StdoutLine: {'line': b'running build_py\n'}
+[38.554140] (motor_control_pkg) StdoutLine: {'line': b'running install\n'}
+[38.557019] (wit_ros2_imu) StdoutLine: {'line': b"reading manifest file '../../build/wit_ros2_imu/wit_ros2_imu.egg-info/SOURCES.txt'\n"}
+[38.558287] (motor_control_pkg) StdoutLine: {'line': b'running install_lib\n'}
+[38.567689] (wit_ros2_imu) StdoutLine: {'line': b"writing manifest file '../../build/wit_ros2_imu/wit_ros2_imu.egg-info/SOURCES.txt'\n"}
+[38.569673] (wit_ros2_imu) StdoutLine: {'line': b'running build\n'}
+[38.570792] (wit_ros2_imu) StdoutLine: {'line': b'running build_py\n'}
+[38.575765] (wit_ros2_imu) StdoutLine: {'line': b'running install\n'}
+[38.578717] (wit_ros2_imu) StdoutLine: {'line': b'running install_lib\n'}
+[38.585299] (motor_control_pkg) StdoutLine: {'line': b'running install_data\n'}
+[38.586771] (motor_control_pkg) StdoutLine: {'line': b'running install_egg_info\n'}
+[38.594425] (wit_ros2_imu) StdoutLine: {'line': b'running install_data\n'}
+[38.596752] (wit_ros2_imu) StdoutLine: {'line': b'copying launch/rviz_and_imu.launch.py -> /home/ubuntu/robot_ws/install/wit_ros2_imu/share/wit_ros2_imu\n'}
+[38.598453] (wit_ros2_imu) StdoutLine: {'line': b'running install_egg_info\n'}
+[38.604032] (motor_control_pkg) StdoutLine: {'line': b"removing '/home/ubuntu/robot_ws/install/motor_control_pkg/lib/python3.10/site-packages/motor_control_pkg-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[38.608041] (motor_control_pkg) StdoutLine: {'line': b'Copying ../../build/motor_control_pkg/motor_control_pkg.egg-info to /home/ubuntu/robot_ws/install/motor_control_pkg/lib/python3.10/site-packages/motor_control_pkg-0.0.0-py3.10.egg-info\n'}
+[38.612106] (-) TimerEvent: {}
+[38.623556] (motor_control_pkg) StdoutLine: {'line': b'running install_scripts\n'}
+[38.628502] (wit_ros2_imu) StdoutLine: {'line': b"removing '/home/ubuntu/robot_ws/install/wit_ros2_imu/lib/python3.10/site-packages/wit_ros2_imu-0.0.0-py3.10.egg-info' (and everything under it)\n"}
+[38.632574] (wit_ros2_imu) StdoutLine: {'line': b'Copying ../../build/wit_ros2_imu/wit_ros2_imu.egg-info to /home/ubuntu/robot_ws/install/wit_ros2_imu/lib/python3.10/site-packages/wit_ros2_imu-0.0.0-py3.10.egg-info\n'}
+[38.646426] (wit_ros2_imu) StdoutLine: {'line': b'running install_scripts\n'}
+[38.712411] (-) TimerEvent: {}
+[38.813886] (-) TimerEvent: {}
+[38.825445] (motor_control_pkg) StdoutLine: {'line': b'Installing fake_motor_control script to /home/ubuntu/robot_ws/install/motor_control_pkg/lib/motor_control_pkg\n'}
+[38.827599] (motor_control_pkg) StdoutLine: {'line': b'Installing motor_control script to /home/ubuntu/robot_ws/install/motor_control_pkg/lib/motor_control_pkg\n'}
+[38.829382] (motor_control_pkg) StdoutLine: {'line': b'Installing motor_control_gps_imu script to /home/ubuntu/robot_ws/install/motor_control_pkg/lib/motor_control_pkg\n'}
+[38.832285] (motor_control_pkg) StdoutLine: {'line': b'Installing motor_control_imu script to /home/ubuntu/robot_ws/install/motor_control_pkg/lib/motor_control_pkg\n'}
+[38.836621] (motor_control_pkg) StdoutLine: {'line': b"writing list of installed files to '/home/ubuntu/robot_ws/build/motor_control_pkg/install.log'\n"}
+[38.845883] (wit_ros2_imu) StdoutLine: {'line': b'Installing print_relative_yaw script to /home/ubuntu/robot_ws/install/wit_ros2_imu/lib/wit_ros2_imu\n'}
+[38.848054] (wit_ros2_imu) StdoutLine: {'line': b'Installing wit_ros2_imu script to /home/ubuntu/robot_ws/install/wit_ros2_imu/lib/wit_ros2_imu\n'}
+[38.853096] (wit_ros2_imu) StdoutLine: {'line': b"writing list of installed files to '/home/ubuntu/robot_ws/build/wit_ros2_imu/install.log'\n"}
+[38.914371] (-) TimerEvent: {}
+[39.016139] (-) TimerEvent: {}
+[39.117792] (-) TimerEvent: {}
+[39.147395] (motor_control_pkg) CommandEnded: {'returncode': 0}
+[39.214419] (motor_control_pkg) JobEnded: {'identifier': 'motor_control_pkg', 'rc': 0}
+[39.225590] (-) TimerEvent: {}
+[39.226427] (wit_ros2_imu) CommandEnded: {'returncode': 0}
+[39.292026] (wit_ros2_imu) JobEnded: {'identifier': 'wit_ros2_imu', 'rc': 0}
+[39.299694] (-) EventReactorShutdown: {}
